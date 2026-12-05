@@ -1,0 +1,3659 @@
+[
+  {
+    "id": "apple",
+    "name": "苹果",
+    "en": "Apple",
+    "ticker": "AAPL",
+    "region": "美国",
+    "sector": "消费与零售",
+    "model": "硬件入口与服务",
+    "private": false,
+    "valuation": {
+      "value": 5039.0,
+      "date": "2026-12-03",
+      "kind": "上市市值",
+      "url": "https://analysthero.com/history/2026-12-03"
+    },
+    "question": "一部已经卖出的 iPhone，还能为苹果带来多少收入？",
+    "business": "消费者按台购买设备，再为存储、内容和保障付费。开发者也为分发和应用内交易向苹果付费。装机量由此成为下一期服务收入的起点。",
+    "moat": "设备、账号、应用和家庭共享积累在同一个系统里。单件硬件容易比较价格，迁移整套使用习惯的成本高得多。",
+    "market": "全球高端手机、个人计算和数字服务。硬件与三星竞争，平台分发权同时受到 Android、网页应用与监管规则约束。",
+    "economics": "硬件毛利和服务毛利不同。服务占比上升能改善整体毛利，但应用商店抽成、搜索分成、云存储的成本结构又各不相同。",
+    "history": [
+      {
+        "period": "1984",
+        "title": "个人电脑",
+        "text": "Macintosh 把软硬件设计捆在一台机器里。收入主要在卖出设备时确认，增长要靠下一台销量。"
+      },
+      {
+        "period": "2007–2008",
+        "title": "手机变成分发渠道",
+        "text": "iPhone 随后接上 App Store。第三方开发者给手机添用途，苹果获得分发权和持续收费的机会。"
+      },
+      {
+        "period": "2020年代",
+        "title": "经营已售设备",
+        "text": "订阅、支付和售后延长单台设备的收入寿命。换机放慢时，活跃设备和服务毛利尤其值得看。"
+      }
+    ],
+    "thesis": "服务收入继续比硬件更快增长，苹果能在用户延长换机周期时保住利润率。",
+    "test": "连续两个财年对照服务毛利率、服务收入占比与 iPhone 收入。若服务占比上升而集团毛利率持续下滑，重新检查分成费率与云服务成本。",
+    "financials": {
+      "unit": "USD",
+      "measure": "净利润",
+      "revenueLabel": "营收",
+      "annual": [
+        {
+          "start": "2009-09-27",
+          "end": "2010-09-25",
+          "revenue": 65.225,
+          "profit": 14.013,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/320193/000119312513170623/0001193125-13-170623-index.htm"
+          ]
+        },
+        {
+          "start": "2014-09-28",
+          "end": "2015-09-26",
+          "revenue": 233.715,
+          "profit": 53.394,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/320193/000032019317000070/0000320193-17-000070-index.htm"
+          ]
+        },
+        {
+          "start": "2019-09-29",
+          "end": "2020-09-26",
+          "revenue": 274.515,
+          "profit": 57.411,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/320193/000032019322000108/0000320193-22-000108-index.htm"
+          ]
+        },
+        {
+          "start": "2021-09-26",
+          "end": "2022-09-24",
+          "revenue": 394.328,
+          "profit": 99.803,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/0000320193-24-000123-index.htm"
+          ]
+        },
+        {
+          "start": "2022-09-25",
+          "end": "2023-09-30",
+          "revenue": 383.285,
+          "profit": 96.995,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/0000320193-25-000079-index.htm"
+          ]
+        },
+        {
+          "start": "2023-10-01",
+          "end": "2024-09-28",
+          "revenue": 391.035,
+          "profit": 93.736,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/0000320193-26-000026-index.htm"
+          ]
+        },
+        {
+          "start": "2024-09-29",
+          "end": "2025-09-27",
+          "revenue": 416.161,
+          "profit": 112.01,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/0000320193-26-000026-index.htm"
+          ]
+        },
+        {
+          "start": "2025-09-28",
+          "end": "2026-09-26",
+          "revenue": 478.834,
+          "profit": 132.175,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/0000320193-26-000026-index.htm"
+          ]
+        }
+      ],
+      "recent": null
+    },
+    "sources": [
+      {
+        "label": "业务披露与经营材料",
+        "url": "https://www.apple.com/newsroom/2026/11/apple-reports-fourth-quarter-results/"
+      },
+      {
+        "label": "公司沿革与产品资料",
+        "url": "https://www.apple.com/newsroom/2017/01/iphone-at-ten-the-revolution-continues/"
+      }
+    ],
+    "evidence": {
+      "title": "服务收入",
+      "text": "2023 财年为 852.00 亿美元，到 2025 财年达到 1,091.58 亿美元。用同期集团营收作分母，服务占比从约 22% 提高到 26%。",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm"
+    }
+  },
+  {
+    "id": "nvidia",
+    "name": "英伟达",
+    "en": "NVIDIA",
+    "ticker": "NVDA",
+    "region": "美国",
+    "sector": "芯片与设备",
+    "model": "加速计算平台",
+    "private": false,
+    "valuation": {
+      "value": 3633.0,
+      "date": "2026-12-03",
+      "kind": "上市市值",
+      "url": "https://analysthero.com/history/2026-12-03"
+    },
+    "question": "客户为芯片性能付费，也为更早把一座计算集群用起来付费。",
+    "business": "向云厂商、整机商和研究机构销售加速器、网络与系统。客户购买的是可以部署的算力，包括互连、软件库和开发工具。",
+    "moat": "CUDA 积累的代码、调试经验与人才使替换成本跨越硬件采购。系统越大，通信效率和集群可靠性越能左右每次训练的成本。",
+    "market": "主要买方是少数大型云与 AI 公司。AMD 和客户的自研芯片争夺预算，尤其容易先切入负载稳定的大规模推理。",
+    "economics": "无晶圆厂模式把制造交给伙伴。溢价取决于每美元能完成多少有效计算。新品转换、封装供给和大客户议价都能改变毛利。",
+    "history": [
+      {
+        "period": "1999",
+        "title": "图形芯片",
+        "text": "GeForce 服务游戏与图形渲染。竞争看帧率、功耗和新品节奏。"
+      },
+      {
+        "period": "2006–2007",
+        "title": "通用计算",
+        "text": "CUDA 让开发者能把显卡用于科学计算。写好的程序和软件库给下一代芯片留下用户。"
+      },
+      {
+        "period": "2020–2026",
+        "title": "整套数据中心",
+        "text": "收购 Mellanox 后，芯片与高速互连协同销售。训练集群扩张又把机架、电源和网络推到采购中心。"
+      }
+    ],
+    "thesis": "训练继续支撑系统订单，推理会先出现客户自研替代。利润率可能先于总营收反映定价权变化。",
+    "test": "逐季对照数据中心收入、网络收入与毛利率。若客户 AI 资本开支仍上升而英伟达数据中心增长持续落后，削弱对其份额的判断。",
+    "financials": {
+      "unit": "USD",
+      "measure": "净利润",
+      "revenueLabel": "营收",
+      "annual": [
+        {
+          "start": "2009-01-26",
+          "end": "2010-01-31",
+          "revenue": 3.32645,
+          "profit": -0.06799,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/1045810/000104581012000013/0001045810-12-000013-index.htm"
+          ]
+        },
+        {
+          "start": "2014-01-27",
+          "end": "2015-01-25",
+          "revenue": 4.682,
+          "profit": 0.631,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/1045810/000104581017000027/0001045810-17-000027-index.htm"
+          ]
+        },
+        {
+          "start": "2019-01-28",
+          "end": "2020-01-26",
+          "revenue": 10.918,
+          "profit": 2.796,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/1045810/000104581022000036/0001045810-22-000036-index.htm"
+          ]
+        },
+        {
+          "start": "2021-02-01",
+          "end": "2022-01-30",
+          "revenue": 26.914,
+          "profit": 9.752,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000029/0001045810-24-000029-index.htm",
+            "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000036/0001045810-26-000036-index.htm"
+          ]
+        },
+        {
+          "start": "2022-01-31",
+          "end": "2023-01-29",
+          "revenue": 26.974,
+          "profit": 4.368,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/0001045810-25-000023-index.htm",
+            "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000036/0001045810-26-000036-index.htm"
+          ]
+        },
+        {
+          "start": "2023-01-30",
+          "end": "2024-01-28",
+          "revenue": 60.922,
+          "profit": 29.76,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/0001045810-26-000021-index.htm",
+            "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000036/0001045810-26-000036-index.htm"
+          ]
+        },
+        {
+          "start": "2024-01-29",
+          "end": "2025-01-26",
+          "revenue": 130.497,
+          "profit": 72.88,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/0001045810-26-000021-index.htm",
+            "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000036/0001045810-26-000036-index.htm"
+          ]
+        },
+        {
+          "start": "2025-01-27",
+          "end": "2026-01-25",
+          "revenue": 215.938,
+          "profit": 120.067,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/0001045810-26-000021-index.htm",
+            "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000036/0001045810-26-000036-index.htm"
+          ]
+        }
+      ],
+      "recent": {
+        "start": "2026-07-27",
+        "end": "2026-10-25",
+        "revenue": 115.8,
+        "profit": 65.3,
+        "sources": [
+          "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027"
+        ]
+      }
+    },
+    "sources": [
+      {
+        "label": "业务披露与经营材料",
+        "url": "https://www.nvidia.com/en-us/about-nvidia/corporate-timeline/"
+      },
+      {
+        "label": "公司沿革与产品资料",
+        "url": "https://www.nvidia.com/en-us/about-nvidia/corporate-timeline/"
+      }
+    ],
+    "evidence": {
+      "title": "数据中心超过游戏",
+      "text": "2024 财年至 2026 财年，数据中心收入从 475.25 亿增至 1,937.37 亿美元，同期游戏收入从 104.47 亿增至 160.42 亿美元。营收重心的迁移远快于游戏业务本身的增长。",
+      "url": "https://s201.q4cdn.com/141608511/files/doc_financials/2026/ar/2026-Annual-Report-Web.pdf#page=167"
+    }
+  },
+  {
+    "id": "alphabet",
+    "name": "谷歌母公司",
+    "en": "Alphabet",
+    "ticker": "GOOGL",
+    "region": "美国",
+    "sector": "平台与软件",
+    "model": "搜索广告与云",
+    "private": false,
+    "valuation": {
+      "value": 3585.0,
+      "date": "2026-12-03",
+      "kind": "上市市值",
+      "url": "https://analysthero.com/history/2026-12-03"
+    },
+    "question": "一次搜索直接给出答案之后，谁为这次查询买单？",
+    "business": "广告主按点击或展示竞价。搜索词透露购买意图，YouTube 提供观看时长，Google Cloud 则向企业出售计算与软件服务。",
+    "moat": "查询量改善匹配与竞价，默认分发和浏览器保证入口。转换到 AI 回答时，原有意图数据仍有价值，每次回答的计算成本却会上升。",
+    "market": "搜索广告与电商站内广告、社交广告和 AI 助手争夺营销预算。云业务直接面对 AWS 和 Azure，面对另一群采购者。",
+    "economics": "广告增收需要扣除流量获取成本与计算成本。云利润扩张可能在集团报表里掩盖搜索单位经济性的恶化。",
+    "history": [
+      {
+        "period": "2000",
+        "title": "查询变成广告位",
+        "text": "AdWords 将关键词和广告主预算接起来。具有商业意图的查询尤其值钱。"
+      },
+      {
+        "period": "2006",
+        "title": "从文本走入视频",
+        "text": "收购 YouTube 后，品牌广告和创作者分成成为另一种规模经济，内容成本也随之进入账本。"
+      },
+      {
+        "period": "2020年代",
+        "title": "答案与云算力",
+        "text": "生成式搜索改变结果页，企业又能从云端购买模型。相同的计算基础设施开始服务两种付费路径。"
+      }
+    ],
+    "thesis": "若 AI 入口能保住有商业意图的查询，广告仍可增长。每次回答需要的计算资源会决定多少收入能留下。",
+    "test": "将 Search & other 收入、流量获取成本和集团折旧同向观察，再单看 Cloud 营业利润。若搜索增速和广告效率持续走弱，云增长不能证明搜索转型成功。",
+    "financials": {
+      "unit": "USD",
+      "measure": "净利润",
+      "revenueLabel": "营收",
+      "annual": [
+        {
+          "start": "2015-01-01",
+          "end": "2015-12-31",
+          "revenue": 74.989,
+          "profit": 16.348,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/1652044/000165204418000007/0001652044-18-000007-index.htm"
+          ]
+        },
+        {
+          "start": "2020-01-01",
+          "end": "2020-12-31",
+          "revenue": 182.527,
+          "profit": 40.269,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/1652044/000165204422000019/0001652044-22-000019-index.htm",
+            "https://www.sec.gov/Archives/edgar/data/1652044/000165204423000016/0001652044-23-000016-index.htm"
+          ]
+        },
+        {
+          "start": "2022-01-01",
+          "end": "2022-12-31",
+          "revenue": 282.836,
+          "profit": 59.972,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/1652044/000165204425000014/0001652044-25-000014-index.htm",
+            "https://www.sec.gov/Archives/edgar/data/1652044/000130817926000342/0001308179-26-000342-index.htm"
+          ]
+        },
+        {
+          "start": "2023-01-01",
+          "end": "2023-12-31",
+          "revenue": 307.394,
+          "profit": 73.795,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000018/0001652044-26-000018-index.htm",
+            "https://www.sec.gov/Archives/edgar/data/1652044/000130817926000342/0001308179-26-000342-index.htm"
+          ]
+        },
+        {
+          "start": "2024-01-01",
+          "end": "2024-12-31",
+          "revenue": 350.018,
+          "profit": 100.118,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000018/0001652044-26-000018-index.htm",
+            "https://www.sec.gov/Archives/edgar/data/1652044/000130817926000342/0001308179-26-000342-index.htm"
+          ]
+        },
+        {
+          "start": "2025-01-01",
+          "end": "2025-12-31",
+          "revenue": 402.836,
+          "profit": 132.17,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000018/0001652044-26-000018-index.htm",
+            "https://www.sec.gov/Archives/edgar/data/1652044/000130817926000342/0001308179-26-000342-index.htm"
+          ]
+        }
+      ],
+      "recent": {
+        "start": "2026-07-01",
+        "end": "2026-09-30",
+        "revenue": 127.577,
+        "profit": 26.468,
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/0001652044-26-000084-index.htm"
+        ]
+      }
+    },
+    "sources": [
+      {
+        "label": "业务披露与经营材料",
+        "url": "https://abc.xyz/investor/news/news-details/2026/Alphabet-Announces-Third-Quarter-2026-Results-2026-FCcqxfIfmh/default.aspx"
+      },
+      {
+        "label": "公司沿革与产品资料",
+        "url": "https://blog.google/products-and-platforms/products/search/25-biggest-google-search-updates/"
+      }
+    ]
+  },
+  {
+    "id": "microsoft",
+    "name": "微软",
+    "en": "Microsoft",
+    "ticker": "MSFT",
+    "region": "美国",
+    "sector": "平台与软件",
+    "model": "企业软件与云",
+    "private": false,
+    "valuation": {
+      "value": 3469.0,
+      "date": "2026-12-03",
+      "kind": "上市市值",
+      "url": "https://analysthero.com/history/2026-12-03"
+    },
+    "question": "企业把软件装到云上，微软由此多承担了什么成本？",
+    "business": "企业为办公席位、身份、安全、数据库和 Azure 用量付费。同一个采购部门既能追加席位，也能扩展计算和存储。",
+    "moat": "文件格式、组织身份、权限和采购合同相互配合。更换单个工具很容易，更换全公司协作和治理体系需要协调许多人。",
+    "market": "企业 IT 与云基础设施。AWS 争夺算力，Google Workspace 与开源软件争夺应用层，客户也会采用多云控制依赖。",
+    "economics": "永久许可的复制成本很低。订阅平滑了收入，云和 AI 同时带来服务器折旧、电力与低利用率成本。",
+    "history": [
+      {
+        "period": "1980–1990年代",
+        "title": "软件许可",
+        "text": "PC 厂商预装系统，企业购买 Office 许可。生态扩大几乎不要求微软为每次使用新增设备。"
+      },
+      {
+        "period": "2010–2011",
+        "title": "云与订阅",
+        "text": "Azure 商用和 Office 365 上线，把周期性升级转变为按量与按席位持续收费。"
+      },
+      {
+        "period": "2020年代",
+        "title": "每个席位增加算力",
+        "text": "Copilot 和云端模型把软件与推理结合。用户每多用一次，公司也可能多付一次计算成本。"
+      }
+    ],
+    "thesis": "AI 加购能提高企业客户收入，回报取决于新增收入是否跑赢数据中心折旧。",
+    "test": "分别看 Microsoft 365 商业收入、Azure 增长和云毛利率。若加购扩张而云毛利率连续两年走弱，降低对 AI 增量利润的判断。",
+    "financials": {
+      "unit": "USD",
+      "measure": "净利润",
+      "revenueLabel": "营收",
+      "annual": [
+        {
+          "start": "2009-07-01",
+          "end": "2010-06-30",
+          "revenue": 62.484,
+          "profit": 18.76,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/789019/000119312510171791/0001193125-10-171791-index.htm",
+            "https://www.sec.gov/Archives/edgar/data/789019/000119312512316848/0001193125-12-316848-index.htm"
+          ]
+        },
+        {
+          "start": "2014-07-01",
+          "end": "2015-06-30",
+          "revenue": 93.58,
+          "profit": 12.193,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/789019/000156459017014900/0001564590-17-014900-index.htm"
+          ]
+        },
+        {
+          "start": "2019-07-01",
+          "end": "2020-06-30",
+          "revenue": 143.015,
+          "profit": 44.281,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/789019/000156459022026876/0001564590-22-026876-index.htm"
+          ]
+        },
+        {
+          "start": "2021-07-01",
+          "end": "2022-06-30",
+          "revenue": 198.27,
+          "profit": 72.738,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/789019/000095017024132722/0000950170-24-132722-index.htm",
+            "https://www.sec.gov/Archives/edgar/data/789019/000119312526427849/0001193125-26-427849-index.htm"
+          ]
+        },
+        {
+          "start": "2022-07-01",
+          "end": "2023-06-30",
+          "revenue": 211.915,
+          "profit": 72.361,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/789019/000095017025100235/0000950170-25-100235-index.htm",
+            "https://www.sec.gov/Archives/edgar/data/789019/000119312526427849/0001193125-26-427849-index.htm"
+          ]
+        },
+        {
+          "start": "2023-07-01",
+          "end": "2024-06-30",
+          "revenue": 245.122,
+          "profit": 88.136,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/0001193125-26-323660-index.htm",
+            "https://www.sec.gov/Archives/edgar/data/789019/000119312526427849/0001193125-26-427849-index.htm"
+          ]
+        },
+        {
+          "start": "2024-07-01",
+          "end": "2025-06-30",
+          "revenue": 281.724,
+          "profit": 101.832,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/0001193125-26-323660-index.htm",
+            "https://www.sec.gov/Archives/edgar/data/789019/000119312526427849/0001193125-26-427849-index.htm"
+          ]
+        },
+        {
+          "start": "2025-07-01",
+          "end": "2026-06-30",
+          "revenue": 331.839,
+          "profit": 133.749,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/0001193125-26-323660-index.htm",
+            "https://www.sec.gov/Archives/edgar/data/789019/000119312526427849/0001193125-26-427849-index.htm"
+          ]
+        }
+      ],
+      "recent": {
+        "start": "2026-07-01",
+        "end": "2026-09-30",
+        "revenue": 92.279,
+        "profit": 36.629,
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/0001193125-26-436133-index.htm"
+        ]
+      }
+    },
+    "sources": [
+      {
+        "label": "业务披露与经营材料",
+        "url": "https://www.microsoft.com/investor/reports/ar26/index.html"
+      },
+      {
+        "label": "公司沿革与产品资料",
+        "url": "https://news.microsoft.com/facts-about-microsoft/"
+      }
+    ]
+  },
+  {
+    "id": "amazon",
+    "name": "亚马逊",
+    "en": "Amazon",
+    "ticker": "AMZN",
+    "region": "美国",
+    "sector": "平台与软件",
+    "model": "零售、履约与云",
+    "private": false,
+    "valuation": {
+      "value": 2798.0,
+      "date": "2026-12-03",
+      "kind": "上市市值",
+      "url": "https://analysthero.com/history/2026-12-03"
+    },
+    "question": "把自己的仓库和服务器租给别人，怎样改变一家书店？",
+    "business": "自营零售赚购销差价，商家支付佣金、履约和广告费，消费者购买 Prime，企业按用量购买 AWS。几类付款人共享流量或基础设施。",
+    "moat": "订单密度摊薄末端配送成本，商家与买家互相吸引。AWS 的黏性来自已经部署的应用和数据，和零售网络的形成路径不同。",
+    "market": "北美及国际电商面对沃尔玛、区域电商和品牌直销。云市场面对微软、谷歌以及企业自建机房。",
+    "economics": "自营商品按全额计收入，第三方佣金按净额确认。收入增速不能直接代表交易额。AWS 营业利润和集团自由现金流也会被扩建机房拉开。",
+    "history": [
+      {
+        "period": "1995",
+        "title": "线上书店",
+        "text": "通过无限接近虚拟货架的目录集中订单，每多卖一本书仍要采购并交付一本书。"
+      },
+      {
+        "period": "2000–2006",
+        "title": "开放基础设施",
+        "text": "Marketplace 吸纳第三方，Prime 聚拢高频买家，AWS 对外出售计算资源。交易双方和收费单位一起扩展。"
+      },
+      {
+        "period": "2010–2020年代",
+        "title": "一笔订单多次收费",
+        "text": "商家购买履约和搜索曝光，云客户购买更多托管服务。物流网络与机房都要求先投资再回收。"
+      }
+    ],
+    "thesis": "广告和第三方服务可提高每笔零售交易的贡献，AI 机房投资会让 AWS 利润与集团现金流暂时背离。",
+    "test": "同时跟踪第三方卖家服务、广告收入、AWS 营业利润和资本开支。若履约效率改善后北美零售利润仍长期下滑，重估零售端的收费空间。",
+    "financials": {
+      "unit": "USD",
+      "measure": "净利润",
+      "revenueLabel": "营收",
+      "annual": [
+        {
+          "start": "2010-01-01",
+          "end": "2010-12-31",
+          "revenue": 34.204,
+          "profit": 1.152,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/1018724/000119312513028520/0001193125-13-028520-index.htm"
+          ]
+        },
+        {
+          "start": "2015-01-01",
+          "end": "2015-12-31",
+          "revenue": 107.006,
+          "profit": 0.596,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/1018724/000101872418000005/0001018724-18-000005-index.htm"
+          ]
+        },
+        {
+          "start": "2020-01-01",
+          "end": "2020-12-31",
+          "revenue": 386.064,
+          "profit": 21.331,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/1018724/000101872423000004/0001018724-23-000004-index.htm"
+          ]
+        },
+        {
+          "start": "2022-01-01",
+          "end": "2022-12-31",
+          "revenue": 513.983,
+          "profit": -2.722,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/1018724/000101872425000004/0001018724-25-000004-index.htm",
+            "https://www.sec.gov/Archives/edgar/data/1018724/000110465926041026/0001104659-26-041026-index.htm"
+          ]
+        },
+        {
+          "start": "2023-01-01",
+          "end": "2023-12-31",
+          "revenue": 574.785,
+          "profit": 30.425,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/0001018724-26-000004-index.htm",
+            "https://www.sec.gov/Archives/edgar/data/1018724/000110465926041026/0001104659-26-041026-index.htm"
+          ]
+        },
+        {
+          "start": "2024-01-01",
+          "end": "2024-12-31",
+          "revenue": 637.959,
+          "profit": 59.248,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/0001018724-26-000004-index.htm",
+            "https://www.sec.gov/Archives/edgar/data/1018724/000110465926041026/0001104659-26-041026-index.htm"
+          ]
+        },
+        {
+          "start": "2025-01-01",
+          "end": "2025-12-31",
+          "revenue": 716.924,
+          "profit": 77.67,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/0001018724-26-000004-index.htm",
+            "https://www.sec.gov/Archives/edgar/data/1018724/000110465926041026/0001104659-26-041026-index.htm"
+          ]
+        }
+      ],
+      "recent": {
+        "start": "2026-07-01",
+        "end": "2026-09-30",
+        "revenue": 201.944,
+        "profit": 20.685,
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/0001018724-26-000040-index.htm"
+        ]
+      }
+    },
+    "sources": [
+      {
+        "label": "业务披露与经营材料",
+        "url": "https://press.aboutamazon.com/2001/3/amazon-marketplace-a-winner-for-customers-sellers-and-industry-new-service-grows-over-200-percent-in-first-four-months"
+      },
+      {
+        "label": "公司沿革与产品资料",
+        "url": "https://press.aboutamazon.com/news-releases/news-release-details/worlds-largest-bookseller-opens-web/"
+      }
+    ],
+    "evidence": {
+      "title": "AWS 在账本里的分量",
+      "text": "2025 年 AWS 占集团营收约 18%，却贡献约 57% 的集团营业利润。AWS 营业利润从 2023 年的 246.31 亿美元增至 2025 年的 456.06 亿美元。",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/amzn-20251231.htm"
+    }
+  },
+  {
+    "id": "spacex",
+    "name": "太空探索技术公司",
+    "en": "SpaceX",
+    "ticker": "SPCX",
+    "region": "美国",
+    "sector": "工业与能源",
+    "model": "发射、卫星宽带与计算",
+    "private": false,
+    "valuation": {
+      "value": 1884.0,
+      "date": "2026-12-03",
+      "kind": "上市市值",
+      "url": "https://analysthero.com/history/2026-12-03"
+    },
+    "question": "火箭发射得更便宜，最大的客户有可能是自己。",
+    "business": "向政府与商业客户出售发射服务，通过 Starlink 向用户收取终端和宽带费。并入 xAI 后，集团还经营算力、模型与软件服务。",
+    "moat": "复用与发射频次积累工程经验，自有星座提供稳定载荷。卫星覆盖、地面终端和频谱共同决定网络价值。AI 业务需要单独检验。",
+    "market": "火箭面对其他发射服务与政府采购，宽带面对光纤、移动网络及其他卫星系统。偏远、海事和航空用户的替代选择较少。",
+    "economics": "外部发射收入不能度量为自有星座节约的成本。应分开看连接业务的营业利润、卫星补网资本支出，以及新并入计算业务的投入。",
+    "history": [
+      {
+        "period": "2008",
+        "title": "购买一次发射",
+        "text": "Falcon 1 入轨验证商业运载能力，合同按任务而定，发射失败会直接损害后续订单。"
+      },
+      {
+        "period": "2015–2020",
+        "title": "重复飞行与宽带订阅",
+        "text": "一级回收和 Starlink 测试服务相继落地。发射能力被转化为面向终端用户的月费。"
+      },
+      {
+        "period": "2026",
+        "title": "业务边界再次扩大",
+        "text": "公司上市，披露太空、连接和超级智能三个分部。历史合并报表含重组口径，航天叙事无法独自解释集团利润。"
+      }
+    ],
+    "thesis": "连接业务有望靠订阅摊薄固定投入，但 AI 资产可能主导集团现金需求。",
+    "test": "独立追踪连接分部利润、星座更新支出、超级智能分部利润。若用户增加而连接利润率持续回落，先检查价格、频谱与补网成本。",
+    "financials": {
+      "unit": "USD",
+      "measure": "净利润",
+      "revenueLabel": "营收",
+      "annual": [
+        {
+          "start": "2023-01-01",
+          "end": "2023-12-31",
+          "revenue": 10.387,
+          "profit": -4.628,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm"
+          ]
+        },
+        {
+          "start": "2024-01-01",
+          "end": "2024-12-31",
+          "revenue": 14.015,
+          "profit": 0.791,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm"
+          ]
+        },
+        {
+          "start": "2025-01-01",
+          "end": "2025-12-31",
+          "revenue": 18.674,
+          "profit": -4.937,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm"
+          ]
+        }
+      ],
+      "recent": {
+        "start": "2026-07-01",
+        "end": "2026-09-30",
+        "revenue": 14.575,
+        "profit": 4.404,
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/0001181412/000162828026066880/0001628280-26-066880-index.htm"
+        ]
+      },
+      "note": "招股书按重组后的合并范围列示比较期；早年发射业务的单体利润不可从本表反推。"
+    },
+    "sources": [
+      {
+        "label": "业务披露与经营材料",
+        "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026041365/eu_interviewtranscript06.htm"
+      },
+      {
+        "label": "2026 年三季度 · 经营分部",
+        "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/R10.htm"
+      }
+    ]
+  },
+  {
+    "id": "tsmc",
+    "name": "台积电",
+    "en": "TSMC",
+    "ticker": "2330 / TSM",
+    "region": "中国台湾",
+    "sector": "芯片与设备",
+    "model": "专业晶圆代工",
+    "private": false,
+    "valuation": {
+      "value": 1823.0,
+      "date": "2026-12-03",
+      "kind": "上市市值",
+      "url": "https://analysthero.com/history/2026-12-03"
+    },
+    "question": "台积电替互相竞争的公司造芯片，客户凭什么敢交出设计？",
+    "business": "芯片设计商交付设计，台积电按晶圆制造、封装等工序收费。客户保留产品定价权，代工厂承担厂房设备、良率和产能利用风险。",
+    "moat": "专注代工建立客户信任。多个客户共同填满新产线，工艺学习和设计工具配合又不断降低下一代产品的试错成本。",
+    "market": "先进逻辑、成熟工艺与先进封装各有供需。三星代工、英特尔代工和各地成熟制程厂构成不同层次的竞争。",
+    "economics": "折旧在工厂闲置时仍发生。先进节点占比、良率、投片量和海外工厂的爬坡速度，比单看芯片终端售价更能解释毛利。",
+    "history": [
+      {
+        "period": "1987",
+        "title": "替别人生产",
+        "text": "专业代工把设计与制造分开。即使尚无资金建厂的小公司，也有机会销售自己的芯片。"
+      },
+      {
+        "period": "2010年代",
+        "title": "工艺进入共同设计",
+        "text": "先进制程与 CoWoS 等封装平台发展。客户越早与代工厂协作，量产前换厂的成本越高。"
+      },
+      {
+        "period": "2020年代",
+        "title": "先进封装制约交付",
+        "text": "AI 加速器把逻辑芯片与高带宽内存放在一起，晶圆产能充足也未必能交付完整封装。"
+      }
+    ],
+    "thesis": "先进封装能扩大每个客户的订单价值，海外新厂会考验这种溢价是否足以覆盖新增折旧。",
+    "test": "对照先进制程收入占比、毛利率与资本开支。若先进产品放量且利用率高，毛利率仍连续数季恶化，重估海外产能与良率成本。",
+    "financials": {
+      "unit": "TWD",
+      "measure": "归母净利润",
+      "revenueLabel": "营收",
+      "annual": [
+        {
+          "start": "2015-01-01",
+          "end": "2015-12-31",
+          "revenue": 843.4974,
+          "profit": 302.8509,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/1046179/000119312518121866/0001193125-18-121866-index.htm"
+          ]
+        },
+        {
+          "start": "2020-01-01",
+          "end": "2020-12-31",
+          "revenue": 1339.2548,
+          "profit": 510.744,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/1046179/000119312523107214/0001193125-23-107214-index.htm"
+          ]
+        },
+        {
+          "start": "2022-01-01",
+          "end": "2022-12-31",
+          "revenue": 2263.8913,
+          "profit": 992.9234,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/1046179/000119312525083423/0001193125-25-083423-index.htm"
+          ]
+        },
+        {
+          "start": "2023-01-01",
+          "end": "2023-12-31",
+          "revenue": 2161.7358,
+          "profit": 851.74,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/1046179/000119312525083423/0001193125-25-083423-index.htm"
+          ]
+        },
+        {
+          "start": "2024-01-01",
+          "end": "2024-12-31",
+          "revenue": 2894.307699,
+          "profit": 1173.267703,
+          "sources": [
+            "https://investor.tsmc.com/sites/ir/financial-report/2025/TSMC%202025Q4%20Consolidated%20Financial%20Statements_E_1.pdf#page=9"
+          ]
+        },
+        {
+          "start": "2025-01-01",
+          "end": "2025-12-31",
+          "revenue": 3809.054272,
+          "profit": 1717.882627,
+          "sources": [
+            "https://investor.tsmc.com/sites/ir/financial-report/2025/TSMC%202025Q4%20Consolidated%20Financial%20Statements_E_1.pdf#page=9"
+          ]
+        }
+      ],
+      "recent": {
+        "start": "2026-07-01",
+        "end": "2026-09-30",
+        "revenue": 1494.24,
+        "profit": 763.06,
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000726/a3q26e_withguidancexfinal.htm"
+        ]
+      },
+      "note": "2024 年按 2025 年报的比较数。历史数字可能因会计口径重列而与最初发布值不同。"
+    },
+    "sources": [
+      {
+        "label": "业务披露与经营材料",
+        "url": "https://investor.tsmc.com/static/annualReports/2025/english/index.html"
+      },
+      {
+        "label": "公司沿革与产品资料",
+        "url": "https://investor.tsmc.com/static/annualReports/2012/english/e_2_1.html"
+      }
+    ]
+  },
+  {
+    "id": "aramco",
+    "name": "沙特阿美",
+    "en": "Saudi Aramco",
+    "ticker": "2222",
+    "region": "沙特阿拉伯",
+    "sector": "工业与能源",
+    "model": "低成本油气与炼化",
+    "private": false,
+    "valuation": {
+      "value": 1740.0,
+      "date": "2026-12-03",
+      "kind": "上市市值",
+      "url": "https://analysthero.com/history/2026-12-03"
+    },
+    "question": "一桶油的成本很低，为什么股东拿到的现金仍会上下波动？",
+    "business": "开采并销售原油、天然气，炼制燃料及化工品。上游利润主要取决于售价、产量和开采成本，下游面对产品价差与装置效率。",
+    "moat": "高质量储层和集中的基础设施形成成本优势。产量约束、国家税费与特许权条件决定有多少资源租金流向股东。",
+    "market": "全球原油是大宗商品，客户包括炼厂与贸易商。公司可以占据成本曲线低端，仍需接受全球边际供需决定的油价。",
+    "economics": "低成本保护低油价时的相对利润，不能锁定绝对现金流。分红覆盖还取决于税费、产量配额和维持产能的投资。",
+    "history": [
+      {
+        "period": "1933–1938",
+        "title": "勘探特许经营",
+        "text": "签署石油特许协议并发现商业油田。首要不确定性是能否找到可采储量。"
+      },
+      {
+        "period": "1980年代",
+        "title": "国家控制的出口体系",
+        "text": "沙特取得全部权益，规模化生产与出口网络积累。可用储量的开发节奏同时受国家政策影响。"
+      },
+      {
+        "period": "2019–2020",
+        "title": "上市与下游扩张",
+        "text": "上市后收购 SABIC 控股权，收益更加横跨上游原油与下游化工，两者的景气周期会错开。"
+      }
+    ],
+    "thesis": "低成本产能仍有防守价值，稳定分红需要在中等油价下也能由经营现金覆盖投资。",
+    "test": "观察实现油价、原油产量、上游资本开支及自由现金流与分红之比。若连续两年分红靠净借款覆盖，下调现金回报的可持续性。",
+    "financials": {
+      "unit": "USD",
+      "measure": "净利润",
+      "revenueLabel": "收入及其他销售相关收益",
+      "annual": [
+        {
+          "start": "2024-01-01",
+          "end": "2024-12-31",
+          "revenue": 480.446,
+          "profit": 106.246,
+          "sources": [
+            "https://www.aramco.com/-/media/publications/corporate-reports/reports-and-presentations/2025/fy/saudi-aramco-ara-2025-english.pdf"
+          ]
+        },
+        {
+          "start": "2025-01-01",
+          "end": "2025-12-31",
+          "revenue": 445.654,
+          "profit": 93.389,
+          "sources": [
+            "https://www.aramco.com/-/media/publications/corporate-reports/reports-and-presentations/2025/fy/saudi-aramco-ara-2025-english.pdf"
+          ]
+        }
+      ],
+      "recent": {
+        "start": "2026-07-01",
+        "end": "2026-09-30",
+        "revenue": 140.492,
+        "profit": 36.252,
+        "sources": [
+          "https://www.aramco.com/-/media/publications/corporate-reports/reports-and-presentations/2026/q3/saudi-aramco-q3-2026-interim-report-english.pdf#page=4"
+        ]
+      }
+    },
+    "sources": [
+      {
+        "label": "业务披露与经营材料",
+        "url": "https://www.aramco.com/en/investors/annual-report/downloads"
+      },
+      {
+        "label": "公司沿革与产品资料",
+        "url": "https://www.aramco.com/-/media/publications/corporate-reports/annual-reports/saudi-aramco-ara-2020-english.pdf#page=12"
+      }
+    ]
+  },
+  {
+    "id": "tesla",
+    "name": "特斯拉",
+    "en": "Tesla",
+    "ticker": "TSLA",
+    "region": "美国",
+    "sector": "工业与能源",
+    "model": "电动车与储能",
+    "private": false,
+    "valuation": {
+      "value": 1679.0,
+      "date": "2026-12-03",
+      "kind": "上市市值",
+      "url": "https://analysthero.com/history/2026-12-03"
+    },
+    "question": "卖一辆车、装一套储能、卖一项软件，各自要增加多少成本？",
+    "business": "向车主销售整车、服务与软件，向家庭、电网和开发商销售储能系统。自动驾驶商业化的潜在收益须与已经确认的收入分开。",
+    "moat": "车队、充电网络、软件部署渠道和制造经验能够复用。硬件规模优势也会被同行追赶，软件变现取决于实际功能与允许使用的范围。",
+    "market": "全球电动车面对比亚迪及传统车企。储能面对电池集成商和公用事业采购，两项业务的竞标和产能周期不同。",
+    "economics": "整车降价会立刻作用于全车售价。软件增购和储能利润可能部分抵消，但应剔开监管积分波动，分别核对分部。",
+    "history": [
+      {
+        "period": "2008",
+        "title": "小量高价跑车",
+        "text": "Roadster 用高价覆盖低产量，电驱动的可行性比单位成本更重要。"
+      },
+      {
+        "period": "2017",
+        "title": "大众车型量产",
+        "text": "Model 3 把问题转向工厂良率和产能利用率。销量放大后，价格竞争对利润的影响加深。"
+      },
+      {
+        "period": "2020年代",
+        "title": "储能和软件",
+        "text": "Megapack 将电芯、控制系统和电力项目连接起来。车队软件又提供后续收费渠道，各自需要不同的验证。"
+      }
+    ],
+    "thesis": "未来两年，储能比尚待大规模验证的无人驾驶服务更容易在分部毛利中体现。",
+    "test": "对照汽车毛利扣除积分、储能分部毛利和实际收费的无人驾驶运营规模。若储能装机增长却利润贡献停滞，修正上述判断。",
+    "financials": {
+      "unit": "USD",
+      "measure": "净利润",
+      "revenueLabel": "营收",
+      "annual": [
+        {
+          "start": "2010-01-01",
+          "end": "2010-12-31",
+          "revenue": 0.11674,
+          "profit": -0.15433,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/1318605/000119312513096241/0001193125-13-096241-index.htm"
+          ]
+        },
+        {
+          "start": "2015-01-01",
+          "end": "2015-12-31",
+          "revenue": 4.04603,
+          "profit": -0.88866,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/1318605/000156459018002956/0001564590-18-002956-index.htm"
+          ]
+        },
+        {
+          "start": "2020-01-01",
+          "end": "2020-12-31",
+          "revenue": 31.536,
+          "profit": 0.721,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/1318605/000095017023001409/0000950170-23-001409-index.htm"
+          ]
+        },
+        {
+          "start": "2022-01-01",
+          "end": "2022-12-31",
+          "revenue": 81.462,
+          "profit": 12.587,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/1318605/000162828025003063/0001628280-25-003063-index.htm",
+            "https://www.sec.gov/Archives/edgar/data/1318605/000110465926116700/0001104659-26-116700-index.htm"
+          ]
+        },
+        {
+          "start": "2023-01-01",
+          "end": "2023-12-31",
+          "revenue": 96.773,
+          "profit": 14.974,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/0001628280-26-003952-index.htm",
+            "https://www.sec.gov/Archives/edgar/data/1318605/000110465926116700/0001104659-26-116700-index.htm"
+          ]
+        },
+        {
+          "start": "2024-01-01",
+          "end": "2024-12-31",
+          "revenue": 97.69,
+          "profit": 7.153,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/0001628280-26-003952-index.htm",
+            "https://www.sec.gov/Archives/edgar/data/1318605/000110465926116700/0001104659-26-116700-index.htm"
+          ]
+        },
+        {
+          "start": "2025-01-01",
+          "end": "2025-12-31",
+          "revenue": 94.827,
+          "profit": 3.855,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/0001628280-26-003952-index.htm",
+            "https://www.sec.gov/Archives/edgar/data/1318605/000110465926116700/0001104659-26-116700-index.htm"
+          ]
+        }
+      ],
+      "recent": {
+        "start": "2026-07-01",
+        "end": "2026-09-30",
+        "revenue": 28.046,
+        "profit": 0.787,
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066775/0001628280-26-066775-index.htm"
+        ]
+      }
+    },
+    "sources": [
+      {
+        "label": "业务披露与经营材料",
+        "url": "https://ir.tesla.com/_flysystem/s3/sec/000162828026066738/tsla-20261021-gen.pdf#page=7"
+      },
+      {
+        "label": "公司沿革与产品资料",
+        "url": "https://ir.tesla.com/press-release/tesla-motors-begins-regular-production-2008-tesla-roadster"
+      }
+    ]
+  },
+  {
+    "id": "anthropic",
+    "name": "Anthropic",
+    "en": "Anthropic",
+    "ticker": "ANT",
+    "region": "美国",
+    "sector": "平台与软件",
+    "model": "企业模型与编程工具",
+    "private": false,
+    "valuation": {
+      "value": 1660.0,
+      "date": "2026-12-03",
+      "kind": "上市市值",
+      "url": "https://stockanalysis.com/stocks/ant/market-cap/"
+    },
+    "question": "客户把模型嵌进生产流程之后，它的价格由什么决定？",
+    "business": "按用量销售 Claude 模型，同时销售团队订阅和编程工具。开发者、企业和云平台把同一模型带进不同的工作流。",
+    "moat": "接入项目权限、评估集和开发流程会提高替换成本。模型性能一旦落后，客户也能通过同一云平台调用多家供应商。",
+    "market": "企业开发工具与通用模型 API 是主要竞争场。OpenAI、谷歌、开源模型及客户自建方案都可争夺同一次调用。",
+    "economics": "编程代理会重复调用模型，客单价与推理成本可能同时上升。招股书中的可转换工具重估会放大会计净亏损，营业亏损更能观察经营趋势。",
+    "history": [
+      {
+        "period": "2021",
+        "title": "建立模型研发团队",
+        "text": "研究与训练先于可销售的产品，外部资本支付前期试错成本。"
+      },
+      {
+        "period": "2023",
+        "title": "开放 Claude",
+        "text": "对话应用和 API 让企业开始按使用量购买模型，调用需求与计算成本同时增长。"
+      },
+      {
+        "period": "2025–2026",
+        "title": "进入开发流程",
+        "text": "Claude Code 把模型接入代码库和开发工具。上市申报首次让外界系统核对用量收入与经营亏损。"
+      }
+    ],
+    "thesis": "企业集成可提高留存，若简单任务快速转向小模型，增长会更加依赖高价值复杂任务。",
+    "test": "观察大客户数量、消费型收入和营业利润率。若用量增长主要靠降价且营业亏损率再次扩大，削弱工作流黏性足以保护利润的判断。",
+    "financials": {
+      "unit": "USD",
+      "measure": "营业利润",
+      "revenueLabel": "营收",
+      "annual": [
+        {
+          "start": "2023-01-01",
+          "end": "2023-12-31",
+          "revenue": 0.041,
+          "profit": -0.551,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/2130357/000162828026072952/anthropicpbc-fwpukmaterials.htm"
+          ]
+        },
+        {
+          "start": "2024-01-01",
+          "end": "2024-12-31",
+          "revenue": 0.386,
+          "profit": -2.98,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/2130357/000162828026072952/anthropicpbc-fwpukmaterials.htm"
+          ]
+        },
+        {
+          "start": "2025-01-01",
+          "end": "2025-12-31",
+          "revenue": 4.585,
+          "profit": -8.06,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/2130357/000162828026072952/anthropicpbc-fwpukmaterials.htm"
+          ]
+        }
+      ],
+      "recent": {
+        "start": "2026-07-01",
+        "end": "2026-09-30",
+        "revenue": 16.956,
+        "profit": -0.567,
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/2130357/000162828026072952/anthropicpbc-fwpukmaterials.htm"
+        ]
+      }
+    },
+    "sources": [
+      {
+        "label": "业务披露与经营材料",
+        "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm"
+      },
+      {
+        "label": "公司沿革与产品资料",
+        "url": "https://www.anthropic.com/news/claude-3-7-sonnet?hsLang=en"
+      }
+    ],
+    "evidence": {
+      "title": "收入扩大之后，营业亏损怎样变化？",
+      "text": "2025 年营业亏损约 80.60 亿美元，高于当年 45.85 亿美元的营收。2026 年第三季度营收 169.56 亿、营业亏损 5.67 亿美元。单季改善仍需用后续同口径期间验证。",
+      "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026072952/anthropicpbc-fwpukmaterials.htm"
+    }
+  },
+  {
+    "id": "broadcom",
+    "name": "博通",
+    "en": "Broadcom",
+    "ticker": "AVGO",
+    "region": "美国",
+    "sector": "芯片与设备",
+    "model": "定制芯片与基础软件",
+    "private": false,
+    "valuation": {
+      "value": 1642.0,
+      "date": "2026-12-03",
+      "kind": "上市市值",
+      "url": "https://analysthero.com/history/2026-12-03"
+    },
+    "question": "一家给云厂商设计芯片的公司，为何还想拥有 VMware？",
+    "business": "为网络设备和云客户提供交换芯片及定制芯片，向企业收取基础软件订阅和维护费。两头的共同点是深度嵌入客户系统。",
+    "moat": "芯片设计胜出后要配合客户多代产品。虚拟化软件迁移则牵涉大量生产负载。留存机制不同，客户集中和涨价反弹也不同。",
+    "market": "芯片面向少数超大规模客户及网络设备商。软件面向大型企业 IT，和公有云迁移、替代虚拟化架构竞争。",
+    "economics": "大型定制项目放量时营收弹性高但集中度上升。软件产生持续现金，收购形成的摊销与负债使 GAAP 净利和现金流明显分化。",
+    "history": [
+      {
+        "period": "2016",
+        "title": "芯片组合扩张",
+        "text": "安华高完成对原博通的收购，扩大通信和网络芯片产品线。"
+      },
+      {
+        "period": "2018–2023",
+        "title": "收购软件现金流",
+        "text": "CA 和 VMware 先后进入集团，客户从购买芯片扩展到续订关键生产软件。"
+      },
+      {
+        "period": "2020年代中期",
+        "title": "定制 AI 集群",
+        "text": "云厂商自研加速器仍需要设计和高速网络伙伴，定制芯片订单与软件续约成为两条独立收入线。"
+      }
+    ],
+    "thesis": "云客户扩大定制芯片支出将有利于博通。软件的短期提价要经受下一轮续约验证。",
+    "test": "分看半导体与基础软件收入、经营现金流和主要客户集中度。若软件涨价后续约客户流失，同时定制项目集中在单一买家，降低对稳定性的判断。",
+    "financials": {
+      "unit": "USD",
+      "measure": "净利润",
+      "revenueLabel": "营收",
+      "annual": [
+        {
+          "start": "2019-11-04",
+          "end": "2020-11-01",
+          "revenue": 23.888,
+          "profit": 2.96,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/1730168/000173016822000118/0001730168-22-000118-index.htm"
+          ]
+        },
+        {
+          "start": "2021-11-01",
+          "end": "2022-10-30",
+          "revenue": 33.203,
+          "profit": 11.495,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/1730168/000173016824000139/0001730168-24-000139-index.htm"
+          ]
+        },
+        {
+          "start": "2022-10-31",
+          "end": "2023-10-29",
+          "revenue": 35.819,
+          "profit": 14.082,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/1730168/000173016825000121/0001730168-25-000121-index.htm",
+            "https://www.sec.gov/Archives/edgar/data/1730168/000173016824000139/0001730168-24-000139-index.htm"
+          ]
+        },
+        {
+          "start": "2023-10-30",
+          "end": "2024-11-03",
+          "revenue": 51.574,
+          "profit": 5.895,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/1730168/000173016825000121/0001730168-25-000121-index.htm",
+            "https://www.sec.gov/Archives/edgar/data/1730168/000173016824000139/0001730168-24-000139-index.htm"
+          ]
+        },
+        {
+          "start": "2024-11-04",
+          "end": "2025-11-02",
+          "revenue": 63.887,
+          "profit": 23.126,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/1730168/000173016825000121/0001730168-25-000121-index.htm"
+          ]
+        }
+      ],
+      "recent": {
+        "start": "2026-05-04",
+        "end": "2026-08-02",
+        "revenue": 29.591,
+        "profit": 13.088,
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000080/0001730168-26-000080-index.htm"
+        ]
+      }
+    },
+    "sources": [
+      {
+        "label": "业务披露与经营材料",
+        "url": "https://investors.broadcom.com/static-files/96641754-401f-4090-a4ab-210728c83a28#page=30"
+      },
+      {
+        "label": "公司沿革与产品资料",
+        "url": "https://investors.broadcom.com/news-releases/news-release-details/avago-technologies-acquire-broadcom-37-billion"
+      }
+    ]
+  },
+  {
+    "id": "meta",
+    "name": "Meta",
+    "en": "Meta Platforms",
+    "ticker": "META",
+    "region": "美国",
+    "sector": "平台与软件",
+    "model": "社交推荐广告",
+    "private": false,
+    "valuation": {
+      "value": 1600.0,
+      "date": "2026-12-03",
+      "kind": "上市市值",
+      "url": "https://analysthero.com/history/2026-12-03"
+    },
+    "question": "朋友关系和推荐算法，哪一种更能让广告主留下来？",
+    "business": "用户贡献内容和注意力，广告主通过竞价购买曝光和转化。Facebook、Instagram 等应用共享广告投放和衡量系统。",
+    "moat": "社交关系有迁移成本，广告工具积累转化反馈。短视频争夺时长时，推荐质量、内容供给与算力也开始决定优势。",
+    "market": "与 TikTok、YouTube 争夺观看时长，与搜索和零售媒体争夺广告预算。终端操作系统规则影响定向与归因能力。",
+    "economics": "多一次曝光的分发成本有限，推荐训练和推理资本开支会上升。应用家族盈利与 Reality Labs 投入应分开观察。",
+    "history": [
+      {
+        "period": "2006",
+        "title": "动态消息",
+        "text": "关系链进入信息流，每个用户看到的内容不同，广告可以伴随信息流分发。"
+      },
+      {
+        "period": "2012",
+        "title": "进入移动与图片",
+        "text": "收购 Instagram，随后把移动流量接入统一广告系统，扩大可售库存。"
+      },
+      {
+        "period": "2020年代",
+        "title": "推荐超越关注关系",
+        "text": "Reels 等产品按兴趣推荐陌生创作者。获取注意力的方式更接近内容平台，推荐基础设施也更重。"
+      }
+    ],
+    "thesis": "推荐改善能提高每次观看的广告价值，但回报必须覆盖数据中心折旧。",
+    "test": "拆看广告展示次数、平均单价和应用家族营业利润。若展示增加、单价和利润率却同步持续下降，增加时长可能在稀释高价值库存。",
+    "financials": {
+      "unit": "USD",
+      "measure": "净利润",
+      "revenueLabel": "营收",
+      "annual": [
+        {
+          "start": "2010-01-01",
+          "end": "2010-12-31",
+          "revenue": 1.974,
+          "profit": 0.606,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/1326801/000132680113000003/0001326801-13-000003-index.htm"
+          ]
+        },
+        {
+          "start": "2015-01-01",
+          "end": "2015-12-31",
+          "revenue": 17.928,
+          "profit": 3.688,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/1326801/000132680118000009/0001326801-18-000009-index.htm"
+          ]
+        },
+        {
+          "start": "2020-01-01",
+          "end": "2020-12-31",
+          "revenue": 85.965,
+          "profit": 29.146,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/1326801/000132680123000013/0001326801-23-000013-index.htm"
+          ]
+        },
+        {
+          "start": "2022-01-01",
+          "end": "2022-12-31",
+          "revenue": 116.609,
+          "profit": 23.2,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/1326801/000132680125000017/0001326801-25-000017-index.htm",
+            "https://www.sec.gov/Archives/edgar/data/1326801/000162828026068935/0001628280-26-068935-index.htm"
+          ]
+        },
+        {
+          "start": "2023-01-01",
+          "end": "2023-12-31",
+          "revenue": 134.902,
+          "profit": 39.098,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/1326801/000162828026003942/0001628280-26-003942-index.htm",
+            "https://www.sec.gov/Archives/edgar/data/1326801/000162828026068935/0001628280-26-068935-index.htm"
+          ]
+        },
+        {
+          "start": "2024-01-01",
+          "end": "2024-12-31",
+          "revenue": 164.501,
+          "profit": 62.36,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/1326801/000162828026003942/0001628280-26-003942-index.htm",
+            "https://www.sec.gov/Archives/edgar/data/1326801/000162828026068935/0001628280-26-068935-index.htm"
+          ]
+        },
+        {
+          "start": "2025-01-01",
+          "end": "2025-12-31",
+          "revenue": 200.966,
+          "profit": 60.458,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/1326801/000162828026003942/0001628280-26-003942-index.htm",
+            "https://www.sec.gov/Archives/edgar/data/1326801/000162828026068935/0001628280-26-068935-index.htm"
+          ]
+        }
+      ],
+      "recent": {
+        "start": "2026-07-01",
+        "end": "2026-09-30",
+        "revenue": 64.601,
+        "profit": 9.86,
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/0001628280-26-066773-index.htm"
+        ]
+      }
+    },
+    "sources": [
+      {
+        "label": "业务披露与经营材料",
+        "url": "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Third-Quarter-2026-Results/"
+      },
+      {
+        "label": "公司沿革与产品资料",
+        "url": "https://about.fb.com/news/2012/04/facebook-to-acquire-instagram/amp/"
+      }
+    ]
+  },
+  {
+    "id": "openai",
+    "name": "OpenAI",
+    "en": "OpenAI",
+    "ticker": "未上市",
+    "region": "美国",
+    "sector": "平台与软件",
+    "model": "个人助手与模型服务",
+    "private": true,
+    "valuation": {
+      "value": 1250.0,
+      "date": "2026-11-06",
+      "kind": "新融资首批交割 · 媒体报道",
+      "url": "https://www.marketscreener.com/news/openai-gets-11-billion-funding-at-1-25-trillion-valuation-bloomberg-news-reports-ce785fd2dc8bf622",
+      "alternative": {
+        "value": 852,
+        "date": "2026-03-31",
+        "kind": "已完成融资 · 公司公告",
+        "url": "https://openai.com/index/accelerating-the-next-phase-ai/"
+      }
+    },
+    "question": "聊天入口积累得越大，免费用户会变成资产还是成本？",
+    "business": "个人和团队按月订阅 ChatGPT，开发者按调用量购买 API，企业购买部署与管理。订阅把不均匀的推理用量装进了相对固定的价格。",
+    "moat": "直接触达用户、历史上下文和工具生态有利于续用。底层模型与云资源仍可替代，免费流量要通过付费转化验证价值。",
+    "market": "消费端面对 Gemini、Claude 和终端内置助手。企业端面对云平台和开源自建。两端的获客成本与付费上限差异很大。",
+    "economics": "训练投入先发生，推理成本随活跃度变化。报道的经营亏损和融资额不能换算成毛利，也不能用年化收入替代全年实收。",
+    "history": [
+      {
+        "period": "2015",
+        "title": "研究组织",
+        "text": "以研究成果吸引人才与资助，训练算力先于可持续收入。"
+      },
+      {
+        "period": "2020–2023",
+        "title": "两种收费单位",
+        "text": "开放 API 后又推出 ChatGPT 和 Plus。按调用收费与固定月费面向不同用户，也转移了不同的成本风险。"
+      },
+      {
+        "period": "2023–2026",
+        "title": "企业与算力承诺",
+        "text": "企业版增加权限和数据治理。更大的训练与推理需求带来长期算力承诺和持续融资。"
+      }
+    ],
+    "thesis": "消费入口有望降低获客成本，但若高频使用者贡献的算力成本增长更快，付费渗透率上升也未必缩小亏损。",
+    "test": "追踪付费用户、实际确认收入与可核实的经营亏损。若付费渗透率上升而亏损占收入比仍扩大，降低对订阅规模效应的判断。",
+    "financials": {
+      "unit": "USD",
+      "measure": "营业利润",
+      "revenueLabel": "营收",
+      "annual": [
+        {
+          "start": "2025-01-01",
+          "end": "2025-12-31",
+          "revenue": 13,
+          "profit": null,
+          "sources": [
+            "https://www.reuters.com/technology/openai-sees-compute-spend-around-600-billion-by-2030-cnbc-reports-2026-02-20/"
+          ]
+        }
+      ],
+      "recent": {
+        "start": "2026-07-01",
+        "end": "2026-09-30",
+        "revenue": null,
+        "profit": -13.5,
+        "sources": [
+          "https://www.ft.com/content/8426bab7-6a3a-474b-a900-e9cfc3a79b26"
+        ]
+      },
+      "note": "媒体报道的近似值。所引材料未给出两个期间的完整同口径分子和分母，缺值保留为空。"
+    },
+    "sources": [
+      {
+        "label": "业务披露与经营材料",
+        "url": "https://cdn.openai.com/pdf/a253471f-8260-40c6-a2cc-aa93fe9f142e/economic-research-chatgpt-usage-paper.pdf#page=60"
+      },
+      {
+        "label": "2026 年 3 月已完成融资",
+        "url": "https://openai.com/index/accelerating-the-next-phase-ai/"
+      },
+      {
+        "label": "2026 年三季度亏损报道 · FT",
+        "url": "https://www.ft.com/content/8426bab7-6a3a-474b-a900-e9cfc3a79b26"
+      }
+    ]
+  },
+  {
+    "id": "lilly",
+    "name": "礼来",
+    "en": "Eli Lilly",
+    "ticker": "LLY",
+    "region": "美国",
+    "sector": "医疗健康",
+    "model": "创新药与规模化制药",
+    "private": false,
+    "valuation": {
+      "value": 1239.0,
+      "date": "2026-12-03",
+      "kind": "上市市值",
+      "url": "https://analysthero.com/history/2026-12-03"
+    },
+    "question": "当药效已经成立，接下来限制利润的是专利、产能，还是支付方？",
+    "business": "经由药品批发商向医疗系统销售处方药，净收入受返利、保险覆盖与地区定价影响。患者、开方医生和实际付款方通常是不同的人。",
+    "moat": "临床证据、专利和规模制造相互配合。慢病药物需要长期依从，真实疗效与供货稳定性会影响医生和支付方的选择。",
+    "market": "糖尿病和肥胖治疗既要与诺和诺德等竞争，也受医保报销、药价谈判和患者自付能力约束。",
+    "economics": "研发成本先投入，成功分子可在专利期内覆盖大量患者。新产能爬坡、净售价下调或专利届满都会改变边际利润。",
+    "history": [
+      {
+        "period": "1920年代",
+        "title": "胰岛素制造",
+        "text": "把疗法转为稳定的大规模生产，制造质量和临床渠道成为可累积的能力。"
+      },
+      {
+        "period": "2022–2023",
+        "title": "同一分子拓展适应证",
+        "text": "替尔泊肽以 Mounjaro、Zepbound 服务不同适应证，临床证据与支付覆盖分别推进。"
+      },
+      {
+        "period": "2020年代中期",
+        "title": "兑现处方需求",
+        "text": "大规模扩产把供给约束带入财报。能否让患者持续用药，直接影响每位新增患者的长期价值。"
+      }
+    ],
+    "thesis": "如果治疗人群持续扩大，销量可能覆盖净价下行。若支付方把疗程压短，新增处方会高估价值。",
+    "test": "逐季对照产品销量与净价贡献、产能利用和医保覆盖。若销量仍增长而净价侵蚀使收入连续停滞，降低对扩产回报的判断。",
+    "financials": {
+      "unit": "USD",
+      "measure": "净利润",
+      "revenueLabel": "营收",
+      "annual": [
+        {
+          "start": "2010-01-01",
+          "end": "2010-12-31",
+          "revenue": 23.076,
+          "profit": 5.0695,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/59478/000005947813000007/0000059478-13-000007-index.htm"
+          ]
+        },
+        {
+          "start": "2015-01-01",
+          "end": "2015-12-31",
+          "revenue": 19.9587,
+          "profit": 2.4084,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/59478/000005947818000089/0000059478-18-000089-index.htm"
+          ]
+        },
+        {
+          "start": "2020-01-01",
+          "end": "2020-12-31",
+          "revenue": 24.5398,
+          "profit": 6.1937,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/59478/000005947823000082/0000059478-23-000082-index.htm"
+          ]
+        },
+        {
+          "start": "2022-01-01",
+          "end": "2022-12-31",
+          "revenue": 28.5414,
+          "profit": 6.2448,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/59478/000005947825000067/0000059478-25-000067-index.htm"
+          ]
+        },
+        {
+          "start": "2023-01-01",
+          "end": "2023-12-31",
+          "revenue": 34.124,
+          "profit": 5.24,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/0000059478-26-000013-index.htm"
+          ]
+        },
+        {
+          "start": "2024-01-01",
+          "end": "2024-12-31",
+          "revenue": 45.043,
+          "profit": 10.59,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/0000059478-26-000013-index.htm"
+          ]
+        },
+        {
+          "start": "2025-01-01",
+          "end": "2025-12-31",
+          "revenue": 65.179,
+          "profit": 20.64,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/0000059478-26-000013-index.htm"
+          ]
+        }
+      ],
+      "recent": {
+        "start": "2026-07-01",
+        "end": "2026-09-30",
+        "revenue": 24.397,
+        "profit": 6.451,
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/59478/000005947826000108/0000059478-26-000108-index.htm"
+        ]
+      }
+    },
+    "sources": [
+      {
+        "label": "业务披露与经营材料",
+        "url": "https://investor.lilly.com/news-releases/news-release-details/lilly-reports-third-quarter-2026-financial-results-raises-full"
+      },
+      {
+        "label": "公司沿革与产品资料",
+        "url": "https://www.lilly.com/about/history"
+      }
+    ]
+  },
+  {
+    "id": "berkshire",
+    "name": "伯克希尔·哈撒韦",
+    "en": "Berkshire Hathaway",
+    "ticker": "BRK.B",
+    "region": "美国",
+    "sector": "金融",
+    "model": "保险浮存金与资本配置",
+    "private": false,
+    "valuation": {
+      "value": 1221.0,
+      "date": "2026-12-03",
+      "kind": "上市市值",
+      "url": "https://analysthero.com/history/2026-12-03"
+    },
+    "question": "保费今天到账、赔款多年后才付，这笔时间差究竟值多少钱？",
+    "business": "保单先收保费后赔付，形成浮存金。铁路、能源、制造与零售企业另行经营，集团总部配置可长期使用的资本。",
+    "moat": "低成本长期资金、无需定期赎回的股权，以及在市场紧张时迅速成交的能力互相增强。浮存金最终需要赔付，成本依赖承保纪律。",
+    "market": "保险面对其他财险和再保险公司，铁路与电力各有区域性市场。资本配置则和回购、债券及外部收购机会竞争。",
+    "economics": "股票市值变化进入净利润。判断常态收益还要核对承保损益、利息收入和实业营业利润。铁路与电力需要大量维护资本。",
+    "history": [
+      {
+        "period": "1960年代",
+        "title": "从纺织进入保险",
+        "text": "纺织厂留存利润难以获得高回报。1967 年买入 National Indemnity，开始获得可投资的保险资金。"
+      },
+      {
+        "period": "2010",
+        "title": "控股基础设施",
+        "text": "完成 BNSF 收购，铁路成为可长期吸收资本的全资业务，同时带来维护和扩建责任。"
+      },
+      {
+        "period": "2020年代",
+        "title": "规模改变机会集",
+        "text": "能显著改变集团回报的交易变少。保险定价、现金收益与内部再投资比小额选股更影响整体结果。"
+      }
+    ],
+    "thesis": "未来回报更依赖保险和全资企业的资本回报，现金只有在取得合适价格的资产后才显示配置价值。",
+    "test": "跨承保周期看浮存金成本、每股营业收益和铁路能源资本回报。若持续承保亏损且大额并购收益偏低，应下调配置优势。",
+    "financials": {
+      "unit": "USD",
+      "measure": "净利润",
+      "revenueLabel": "营收",
+      "annual": [
+        {
+          "start": "2010-01-01",
+          "end": "2010-12-31",
+          "revenue": 136.185,
+          "profit": 12.967,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/1067983/000119312513087679/0001193125-13-087679-index.htm"
+          ]
+        },
+        {
+          "start": "2015-01-01",
+          "end": "2015-12-31",
+          "revenue": 210.943,
+          "profit": 24.083,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/1067983/000119312518057033/0001193125-18-057033-index.htm"
+          ]
+        },
+        {
+          "start": "2020-01-01",
+          "end": "2020-12-31",
+          "revenue": 245.579,
+          "profit": 42.521,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/1067983/000095017023004451/0000950170-23-004451-index.htm"
+          ]
+        },
+        {
+          "start": "2022-01-01",
+          "end": "2022-12-31",
+          "revenue": 302.02,
+          "profit": -22.759,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/1067983/000095017025025210/0000950170-25-025210-index.htm"
+          ]
+        },
+        {
+          "start": "2023-01-01",
+          "end": "2023-12-31",
+          "revenue": 364.482,
+          "profit": 96.223,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/1067983/000119312526083899/0001193125-26-083899-index.htm"
+          ]
+        },
+        {
+          "start": "2024-01-01",
+          "end": "2024-12-31",
+          "revenue": 371.433,
+          "profit": 88.995,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/1067983/000119312526083899/0001193125-26-083899-index.htm"
+          ]
+        },
+        {
+          "start": "2025-01-01",
+          "end": "2025-12-31",
+          "revenue": 371.444,
+          "profit": 66.968,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/1067983/000119312526083899/0001193125-26-083899-index.htm"
+          ]
+        }
+      ],
+      "recent": {
+        "start": "2026-07-01",
+        "end": "2026-09-30",
+        "revenue": 105.647,
+        "profit": 22.112,
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1067983/000119312526452412/0001193125-26-452412-index.htm"
+        ]
+      },
+      "note": "净利润包含权益证券未实现损益。解读时与年报列示的营业收益、承保利润一并阅读。"
+    },
+    "sources": [
+      {
+        "label": "业务披露与经营材料",
+        "url": "https://www.berkshirehathaway.com/2025ar/2025ar.pdf#page=67"
+      },
+      {
+        "label": "公司沿革与产品资料",
+        "url": "https://www.berkshirehathaway.com/letters/2006ltr.pdf#page=6"
+      }
+    ]
+  },
+  {
+    "id": "walmart",
+    "name": "沃尔玛",
+    "en": "Walmart",
+    "ticker": "WMT",
+    "region": "美国",
+    "sector": "消费与零售",
+    "model": "低价零售与全渠道履约",
+    "private": false,
+    "valuation": {
+      "value": 999.7,
+      "date": "2026-12-03",
+      "kind": "上市市值",
+      "url": "https://analysthero.com/history/2026-12-03"
+    },
+    "question": "一家门店同时做超市和配送站，什么时候会更便宜？",
+    "business": "向消费者销售日用品，从第三方商家获得平台与广告收入。广泛分布的门店可以承担拣货、自提和末端配送。",
+    "moat": "采购规模压低进价，本地客流提高周转。门店离客户近，却要在同一套人工和货架上协调线上线下需求。",
+    "market": "高频食品和日用品是入口，面对地方超市、折扣店和亚马逊。广告主中很多原本就是上架供应商。",
+    "economics": "食品杂货加价空间有限。广告、会员费可以增加单客利润，但拣货、配送和工资上涨能抵消这些收益。",
+    "history": [
+      {
+        "period": "1962",
+        "title": "折扣店",
+        "text": "以低价在较小城市吸引客流，大订单和补货效率支持下一轮降价。"
+      },
+      {
+        "period": "1988",
+        "title": "超级中心",
+        "text": "食品与百货合店，提高到访频率，让消费者顺手购买低频高毛利商品。"
+      },
+      {
+        "period": "2010–2020年代",
+        "title": "门店兼作配送节点",
+        "text": "线上下单、自提与配送把门店变作分布式仓库，站内广告再向供应商出售货架之外的曝光。"
+      }
+    ],
+    "thesis": "高密度区域的到家业务可能随着订单量上升而改善利润。低密度区域的配送难以复制这一结果。",
+    "test": "对照电商销售、集团营业利润增速和公司披露的配送成本变化。若线上渗透持续提高而零售利润率不升，重新检查单均履约成本。",
+    "financials": {
+      "unit": "USD",
+      "measure": "净利润",
+      "revenueLabel": "营收",
+      "annual": [
+        {
+          "start": "2009-02-01",
+          "end": "2010-01-31",
+          "revenue": 408.085,
+          "profit": 14.37,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/104169/000119312512134679/0001193125-12-134679-index.htm"
+          ]
+        },
+        {
+          "start": "2014-02-01",
+          "end": "2015-01-31",
+          "revenue": 485.651,
+          "profit": 16.363,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/104169/000010416917000021/0000104169-17-000021-index.htm"
+          ]
+        },
+        {
+          "start": "2019-02-01",
+          "end": "2020-01-31",
+          "revenue": 523.964,
+          "profit": 14.881,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/104169/000010416922000012/0000104169-22-000012-index.htm"
+          ]
+        },
+        {
+          "start": "2021-02-01",
+          "end": "2022-01-31",
+          "revenue": 572.754,
+          "profit": 13.673,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/104169/000010416924000056/0000104169-24-000056-index.htm",
+            "https://www.sec.gov/Archives/edgar/data/104169/000119312526173673/0001193125-26-173673-index.htm"
+          ]
+        },
+        {
+          "start": "2022-02-01",
+          "end": "2023-01-31",
+          "revenue": 611.289,
+          "profit": 11.68,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/104169/000010416925000021/0000104169-25-000021-index.htm",
+            "https://www.sec.gov/Archives/edgar/data/104169/000119312526173673/0001193125-26-173673-index.htm"
+          ]
+        },
+        {
+          "start": "2023-02-01",
+          "end": "2024-01-31",
+          "revenue": 648.125,
+          "profit": 15.511,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/104169/000010416926000055/0000104169-26-000055-index.htm",
+            "https://www.sec.gov/Archives/edgar/data/104169/000119312526173673/0001193125-26-173673-index.htm"
+          ]
+        },
+        {
+          "start": "2024-02-01",
+          "end": "2025-01-31",
+          "revenue": 680.985,
+          "profit": 19.436,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/104169/000010416926000055/0000104169-26-000055-index.htm",
+            "https://www.sec.gov/Archives/edgar/data/104169/000119312526173673/0001193125-26-173673-index.htm"
+          ]
+        },
+        {
+          "start": "2025-02-01",
+          "end": "2026-01-31",
+          "revenue": 713.163,
+          "profit": 21.893,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/104169/000010416926000055/0000104169-26-000055-index.htm",
+            "https://www.sec.gov/Archives/edgar/data/104169/000119312526173673/0001193125-26-173673-index.htm"
+          ]
+        }
+      ],
+      "recent": {
+        "start": "2026-08-01",
+        "end": "2026-10-31",
+        "revenue": 188.835,
+        "profit": 4.945,
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/0000104169-26-000174-index.htm"
+        ]
+      }
+    },
+    "sources": [
+      {
+        "label": "业务披露与经营材料",
+        "url": "https://stock.walmart.com/_assets/_ef4b3350ef1127ae63b1dd51abb6cf31/walmart/db/950/9988/annual_report/Walmart%2B2026%2BAnnual%2BReport.pdf#page=40"
+      },
+      {
+        "label": "公司沿革与产品资料",
+        "url": "https://corporate.walmart.com/about/history"
+      }
+    ]
+  },
+  {
+    "id": "samsung",
+    "name": "三星电子",
+    "en": "Samsung Electronics",
+    "ticker": "005930",
+    "region": "韩国",
+    "sector": "芯片与设备",
+    "model": "部件制造与终端品牌",
+    "private": false,
+    "valuation": {
+      "value": 992.2,
+      "date": "2026-12-03",
+      "kind": "上市市值",
+      "url": "https://analysthero.com/history/2026-12-03"
+    },
+    "question": "自己做内存、屏幕和手机，能否抵消半导体周期？",
+    "business": "向手机消费者销售整机，也向其他设备厂和数据中心销售存储、显示器件等。晶圆代工还要服务可能与其他分部竞争的客户。",
+    "moat": "产线规模、供应链与终端渠道可共享，存储良率会积累。代工客户对独立性的要求使垂直整合也带来摩擦。",
+    "market": "手机面对苹果与中国品牌，存储面对 SK 海力士及美光，先进代工面对台积电。分部市占变化的意义不同。",
+    "economics": "消费电子竞争压制终端毛利，存储价格又会放大固定制造成本的作用。集团利润高峰可能集中在单一分部。",
+    "history": [
+      {
+        "period": "1980年代",
+        "title": "进入存储制造",
+        "text": "DRAM 依赖资本投入、工艺良率与规模，产品定价容易随行业供需波动。"
+      },
+      {
+        "period": "2010",
+        "title": "Galaxy 手机",
+        "text": "旗舰智能手机带来消费者品牌、渠道和终端溢价，收入不再完全跟随器件价格。"
+      },
+      {
+        "period": "2020年代",
+        "title": "AI 改变存储组合",
+        "text": "高带宽内存带来封装和客户验证要求。终端销量与芯片利润可沿相反方向运动。"
+      }
+    ],
+    "thesis": "内存景气仍决定短期盈利弹性，长期优势取决于高端产品获得持续量产订单。",
+    "test": "将 DS 与 DX 分部营业利润分开看，结合 HBM 认证和存储价格。若价格上涨结束后 DS 利润迅速消失，重新评估产品升级的持久性。",
+    "financials": {
+      "unit": "KRW",
+      "measure": "营业利润",
+      "revenueLabel": "营收",
+      "annual": [
+        {
+          "start": "2024-01-01",
+          "end": "2024-12-31",
+          "revenue": 300870,
+          "profit": 32730,
+          "sources": [
+            "https://news.samsung.com/global/samsung-electronics-announces-fourth-quarter-and-fy-2024-results"
+          ]
+        },
+        {
+          "start": "2025-01-01",
+          "end": "2025-12-31",
+          "revenue": 333600,
+          "profit": 43600,
+          "sources": [
+            "https://news.samsung.com/global/samsung-electronics-announces-fourth-quarter-and-fy-2025-results"
+          ]
+        }
+      ],
+      "recent": {
+        "start": "2026-07-01",
+        "end": "2026-09-30",
+        "revenue": 195300,
+        "profit": 107400,
+        "sources": [
+          "https://news.samsung.com/global/samsung-electronics-announces-third-quarter-2026-results"
+        ]
+      }
+    },
+    "sources": [
+      {
+        "label": "业务披露与经营材料",
+        "url": "https://news.samsung.com/global/samsung-electronics-announces-fourth-quarter-and-fy-2025-results"
+      },
+      {
+        "label": "公司沿革与产品资料",
+        "url": "https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2021_1Q_Interim_Report.pdf#page=17"
+      }
+    ],
+    "evidence": {
+      "title": "利润集中在哪个分部？",
+      "text": "2026 年第三季度，DS 分部营业利润约 106.5 万亿韩元，DX 分部营业亏损约 0.8 万亿韩元。集团创纪录的经营成绩内部，终端业务和芯片业务处在不同境况。",
+      "url": "https://news.samsung.com/global/samsung-electronics-announces-third-quarter-2026-results"
+    }
+  },
+  {
+    "id": "micron",
+    "name": "美光科技",
+    "en": "Micron Technology",
+    "ticker": "MU",
+    "region": "美国",
+    "sector": "芯片与设备",
+    "model": "存储器制造",
+    "private": false,
+    "valuation": {
+      "value": 864.0,
+      "date": "2026-12-03",
+      "kind": "上市市值",
+      "url": "https://analysthero.com/history/2026-12-03"
+    },
+    "question": "同一座工厂，为什么有时亏钱，有时却产生惊人的利润？",
+    "business": "按存储容量向数据中心、手机、电脑及工业客户销售 DRAM 和 NAND。固定产线要持续投资，商品价格对利润有放大效应。",
+    "moat": "单位比特成本、制造良率、资本规模和客户认证阻碍进入。同行扩产仍可让全行业同时遭遇价格下跌。",
+    "market": "标准存储与三星、SK 海力士等竞争。高带宽内存要与加速器和先进封装协同，认证周期提高了短期切换门槛。",
+    "economics": "毛利取决于每比特售价与每比特成本之间的距离。高端产品占比上升与全行业涨价应分别归因。",
+    "history": [
+      {
+        "period": "1980年代",
+        "title": "批量 DRAM",
+        "text": "标准化器件主要以成本、良率和交付能力竞争。"
+      },
+      {
+        "period": "2013",
+        "title": "并购扩大规模",
+        "text": "收购尔必达增加 DRAM 产能与移动客户，规模扩大也增加穿越低谷时的固定成本。"
+      },
+      {
+        "period": "2024起",
+        "title": "进入高带宽内存",
+        "text": "HBM 需要堆叠、封装和客户联合验证，订单的设计环节前移，产能依然会随时间扩张。"
+      }
+    ],
+    "thesis": "HBM 能在短期延长订单可见度，仍难完全消除存储周期。",
+    "test": "对照每比特售价、单位成本、库存和全行业资本开支。若库存和供给增速同时上升而价格开始回落，不能把峰值利润外推。",
+    "financials": {
+      "unit": "USD",
+      "measure": "净利润",
+      "revenueLabel": "营收",
+      "annual": [
+        {
+          "start": "2009-09-04",
+          "end": "2010-09-02",
+          "revenue": 8.482,
+          "profit": 1.85,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/723125/000072312512000156/0000723125-12-000156-index.htm"
+          ]
+        },
+        {
+          "start": "2014-08-29",
+          "end": "2015-09-03",
+          "revenue": 16.192,
+          "profit": 2.899,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/723125/000072312517000131/0000723125-17-000131-index.htm"
+          ]
+        },
+        {
+          "start": "2019-08-30",
+          "end": "2020-09-03",
+          "revenue": 21.435,
+          "profit": 2.687,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/723125/000072312522000048/0000723125-22-000048-index.htm"
+          ]
+        },
+        {
+          "start": "2021-09-03",
+          "end": "2022-09-01",
+          "revenue": 30.758,
+          "profit": 8.687,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/723125/000072312524000027/0000723125-24-000027-index.htm",
+            "https://www.sec.gov/Archives/edgar/data/723125/000072312526000034/0000723125-26-000034-index.htm"
+          ]
+        },
+        {
+          "start": "2022-09-02",
+          "end": "2023-08-31",
+          "revenue": 15.54,
+          "profit": -5.833,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/723125/000072312525000028/0000723125-25-000028-index.htm",
+            "https://www.sec.gov/Archives/edgar/data/723125/000072312526000034/0000723125-26-000034-index.htm"
+          ]
+        },
+        {
+          "start": "2023-09-01",
+          "end": "2024-08-29",
+          "revenue": 25.111,
+          "profit": 0.778,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/0000723125-26-000023-index.htm",
+            "https://www.sec.gov/Archives/edgar/data/723125/000072312526000034/0000723125-26-000034-index.htm"
+          ]
+        },
+        {
+          "start": "2024-08-30",
+          "end": "2025-08-28",
+          "revenue": 37.378,
+          "profit": 8.539,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/0000723125-26-000023-index.htm",
+            "https://www.sec.gov/Archives/edgar/data/723125/000072312526000034/0000723125-26-000034-index.htm"
+          ]
+        },
+        {
+          "start": "2025-08-29",
+          "end": "2026-09-03",
+          "revenue": 133.188,
+          "profit": 84.969,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/0000723125-26-000023-index.htm",
+            "https://www.sec.gov/Archives/edgar/data/723125/000072312526000034/0000723125-26-000034-index.htm"
+          ]
+        }
+      ],
+      "recent": null
+    },
+    "sources": [
+      {
+        "label": "业务披露与经营材料",
+        "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Fiscal-Fourth-Quarter-and-Full-Year-2026-Results/default.aspx"
+      },
+      {
+        "label": "公司沿革与产品资料",
+        "url": "https://my.micron.com/about/blog/company/innovations/micron-ahead-of-the-curve"
+      }
+    ]
+  },
+  {
+    "id": "jpm",
+    "name": "摩根大通",
+    "en": "JPMorgan Chase",
+    "ticker": "JPM",
+    "region": "美国",
+    "sector": "金融",
+    "model": "综合银行与资本市场",
+    "private": false,
+    "valuation": {
+      "value": 852.3,
+      "date": "2026-12-03",
+      "kind": "上市市值",
+      "url": "https://analysthero.com/history/2026-12-03"
+    },
+    "question": "同一家银行的存贷款与投行业务，可以在周期中互相补位吗？",
+    "business": "家庭与企业提供存款，银行通过贷款和证券赚取利差，还从支付、承销、交易及资产管理收费。",
+    "moat": "存款网络降低融资成本，大型企业又需要全球清算、融资和风险管理。客户能在同一银行解决多个问题。",
+    "market": "美国零售银行与全球资本市场是两个主要战场。存款竞争来自同业、货币基金，投行交易还面对证券公司。",
+    "economics": "要在信用损失、存款利率与监管资本之后看有形普通股回报率。某季交易收入跳升未必能改善长期资本回报。",
+    "history": [
+      {
+        "period": "2000–2004",
+        "title": "银行业务拼合",
+        "text": "大通与摩根合并、随后并入 Bank One，投资银行和大规模零售存款进入同一集团。"
+      },
+      {
+        "period": "2008",
+        "title": "危机中扩张",
+        "text": "收购贝尔斯登并承接华盛顿互惠银行的部分业务，扩大规模的同时接下整合和信用风险。"
+      },
+      {
+        "period": "2020年代",
+        "title": "存款与手续费并行",
+        "text": "线上渠道和支付、财富管理深化交叉销售，利率变化仍会重新分配银行与储户之间的收益。"
+      }
+    ],
+    "thesis": "多元手续费有助于缓冲降息后的利差压力，效果取决于信用损失与监管资本要求。",
+    "test": "对照净利息收入、净核销率和有形普通股回报率。若手续费上涨而跨周期回报下降，规模扩大未能创造相应股东价值。",
+    "financials": {
+      "unit": "USD",
+      "measure": "净利润",
+      "revenueLabel": "营收",
+      "annual": [
+        {
+          "start": "2010-01-01",
+          "end": "2010-12-31",
+          "revenue": 102.694,
+          "profit": 17.37,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/19617/000001961713000221/0000019617-13-000221-index.htm"
+          ]
+        },
+        {
+          "start": "2015-01-01",
+          "end": "2015-12-31",
+          "revenue": 93.543,
+          "profit": 24.442,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/19617/000001961718000057/0000019617-18-000057-index.htm"
+          ]
+        },
+        {
+          "start": "2020-01-01",
+          "end": "2020-12-31",
+          "revenue": 119.951,
+          "profit": 29.131,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/19617/000001961723000231/0000019617-23-000231-index.htm"
+          ]
+        },
+        {
+          "start": "2022-01-01",
+          "end": "2022-12-31",
+          "revenue": 128.695,
+          "profit": 37.7,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/19617/000001961725000270/0000019617-25-000270-index.htm",
+            "https://www.sec.gov/Archives/edgar/data/19617/000001961726000096/0000019617-26-000096-index.htm"
+          ]
+        },
+        {
+          "start": "2023-01-01",
+          "end": "2023-12-31",
+          "revenue": 158.104,
+          "profit": 49.6,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/19617/000162828026008131/0001628280-26-008131-index.htm",
+            "https://www.sec.gov/Archives/edgar/data/19617/000001961726000096/0000019617-26-000096-index.htm"
+          ]
+        },
+        {
+          "start": "2024-01-01",
+          "end": "2024-12-31",
+          "revenue": 177.556,
+          "profit": 58.5,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/19617/000162828026008131/0001628280-26-008131-index.htm",
+            "https://www.sec.gov/Archives/edgar/data/19617/000001961726000096/0000019617-26-000096-index.htm"
+          ]
+        },
+        {
+          "start": "2025-01-01",
+          "end": "2025-12-31",
+          "revenue": 182.447,
+          "profit": 57.0,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/19617/000162828026008131/0001628280-26-008131-index.htm",
+            "https://www.sec.gov/Archives/edgar/data/19617/000001961726000096/0000019617-26-000096-index.htm"
+          ]
+        }
+      ],
+      "recent": {
+        "start": "2026-07-01",
+        "end": "2026-09-30",
+        "revenue": 50.2,
+        "profit": 15.3,
+        "sources": [
+          "https://www.jpmorganchase.com/content/dam/jpmc/jpmorgan-chase-and-co/investor-relations/documents/quarterly-earnings/2026/3rd-quarter/6c1f8114-1be4-4174-8292-f75bbb59bc21.pdf#page=1"
+        ]
+      },
+      "note": "净收入已扣除利息支出。与工业企业的营收口径不同，比较银行宜另看资本回报与信用损失。"
+    },
+    "sources": [
+      {
+        "label": "业务披露与经营材料",
+        "url": "https://www.jpmorganchase.com/content/dam/jpmc/jpmorgan-chase-and-co/investor-relations/documents/annualreport-2025.pdf#page=14"
+      },
+      {
+        "label": "公司沿革与产品资料",
+        "url": "https://www.jpmorganchase.com/content/dam/jpmc/jpmorgan-chase-and-co/investor-relations/documents/annualreport-2023.pdf#page=8"
+      }
+    ]
+  },
+  {
+    "id": "amd",
+    "name": "超威半导体",
+    "en": "AMD",
+    "ticker": "AMD",
+    "region": "美国",
+    "sector": "芯片与设备",
+    "model": "通用处理器与加速器",
+    "private": false,
+    "valuation": {
+      "value": 811.5,
+      "date": "2026-12-03",
+      "kind": "上市市值",
+      "url": "https://analysthero.com/history/2026-12-03"
+    },
+    "question": "当买家需要第二家供应商，它能赚到与第一家同样的利润吗？",
+    "business": "设计面向 PC、服务器和数据中心的 CPU、GPU，并提供嵌入式器件。收入来自芯片销售，制造环节依赖外部晶圆厂。",
+    "moat": "x86 兼容、芯粒设计与合作伙伴验证降低了客户采用 EPYC 的成本。GPU 软件环境的成熟度则要单独衡量。",
+    "market": "服务器 CPU 对手包括英特尔和 Arm 方案，AI 加速器面对英伟达及自研芯片。不同市场的替换成本差别很大。",
+    "economics": "服务器高端产品有利于毛利。加速器定价、存储封装成本和研发投入限制利润。收购摊销影响 GAAP 与调整后口径。",
+    "history": [
+      {
+        "period": "2009",
+        "title": "转向外包制造",
+        "text": "分拆制造业务，投资重心转向设计，制程进步开始更依赖代工伙伴。"
+      },
+      {
+        "period": "2017",
+        "title": "Zen 重返服务器",
+        "text": "EPYC 利用现有 x86 软件兼容性进入数据中心，竞争从低价扩展到性能和每机架成本。"
+      },
+      {
+        "period": "2022–2026",
+        "title": "扩展到异构计算",
+        "text": "收购赛灵思带来可编程器件，Instinct 加速器使数据中心收入同时受到 CPU 和 GPU 订单驱动。"
+      }
+    ],
+    "thesis": "第二供应商需求有利于进入采购名单，持续利润取决于软硬件能否在实际生产中反复部署。",
+    "test": "对照数据中心收入、该分部营业利润及可核对的重复部署。若只见一次性大单、随后分部利润率持续下滑，削弱平台化判断。",
+    "financials": {
+      "unit": "USD",
+      "measure": "净利润",
+      "revenueLabel": "营收",
+      "annual": [
+        {
+          "start": "2009-12-27",
+          "end": "2010-12-25",
+          "revenue": 6.494,
+          "profit": 0.471,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/2488/000119312513069422/0001193125-13-069422-index.htm"
+          ]
+        },
+        {
+          "start": "2014-12-28",
+          "end": "2015-12-26",
+          "revenue": 3.991,
+          "profit": -0.66,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/2488/000000248818000042/0000002488-18-000042-index.htm"
+          ]
+        },
+        {
+          "start": "2019-12-29",
+          "end": "2020-12-26",
+          "revenue": 9.763,
+          "profit": 2.49,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/2488/000000248823000047/0000002488-23-000047-index.htm"
+          ]
+        },
+        {
+          "start": "2021-12-26",
+          "end": "2022-12-31",
+          "revenue": 23.601,
+          "profit": 1.32,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/2488/000000248825000012/0000002488-25-000012-index.htm"
+          ]
+        },
+        {
+          "start": "2023-01-01",
+          "end": "2023-12-30",
+          "revenue": 22.68,
+          "profit": 0.854,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/0000002488-26-000018-index.htm"
+          ]
+        },
+        {
+          "start": "2023-12-31",
+          "end": "2024-12-28",
+          "revenue": 25.785,
+          "profit": 1.641,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/0000002488-26-000018-index.htm"
+          ]
+        },
+        {
+          "start": "2024-12-29",
+          "end": "2025-12-27",
+          "revenue": 34.639,
+          "profit": 4.335,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/0000002488-26-000018-index.htm"
+          ]
+        }
+      ],
+      "recent": {
+        "start": "2026-06-28",
+        "end": "2026-09-26",
+        "revenue": 13.377,
+        "profit": 2.428,
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/2488/000000248826000191/0000002488-26-000191-index.htm"
+        ]
+      }
+    },
+    "sources": [
+      {
+        "label": "业务披露与经营材料",
+        "url": "https://ir.amd.com/news-events/press-releases/detail/1303/amd-reports-third-quarter-2026-financial-results"
+      },
+      {
+        "label": "公司沿革与产品资料",
+        "url": "https://www.amd.com/en/newsroom/press-releases/2022-2-14-amd-completes-acquisition-of-xilinx.html"
+      }
+    ]
+  },
+  {
+    "id": "visa",
+    "name": "维萨",
+    "en": "Visa",
+    "ticker": "V",
+    "region": "美国",
+    "sector": "金融",
+    "model": "开放式支付网络",
+    "private": false,
+    "valuation": {
+      "value": 802.3,
+      "date": "2026-12-03",
+      "kind": "上市市值",
+      "url": "https://analysthero.com/history/2026-12-03"
+    },
+    "question": "消费者刷信用卡，利息和手续费分别落到谁手里？",
+    "business": "Visa 向金融机构和支付参与方收取网络服务、处理和跨境相关费用。发卡银行通常承担消费者信用风险并收取信用卡利息。",
+    "moat": "更多发卡人与商户接受同一规则使网络更有用。全球清算、风控、争议处理及历史系统集成提高替换成本。",
+    "market": "与 Mastercard、国内支付网络、账户直连和实时转账系统竞争。数字钱包有时使用卡组织作为底层支付路径。",
+    "economics": "核心网络可处理额外交易而无需按相同比例增加成本。跨境组合与返还客户的激励都会使净收入偏离支付总额增速。",
+    "history": [
+      {
+        "period": "1958–1976",
+        "title": "银行间受理网络",
+        "text": "BankAmericard 从地区计划发展到 Visa 品牌，跨行受理扩大卡片用途。"
+      },
+      {
+        "period": "2008",
+        "title": "统一资本平台",
+        "text": "Visa Inc. 上市，网络技术、品牌和运营的规模投入由公司化平台承担。"
+      },
+      {
+        "period": "2010–2020年代",
+        "title": "卡号进入钱包",
+        "text": "令牌化和线上支付让卡网络进入应用内部。用户看不到卡标，也可能仍在使用同一结算路径。"
+      }
+    ],
+    "thesis": "数字钱包会继续带来交易，真正威胁费率的是绕过卡网络的账户支付。",
+    "test": "跟踪处理笔数、跨境量、客户激励占毛收入比。若电子支付增长而 Visa 笔数和单位净收入长期双降，接受网络被绕开的证据。",
+    "financials": {
+      "unit": "USD",
+      "measure": "净利润",
+      "revenueLabel": "营收",
+      "annual": [
+        {
+          "start": "2009-10-01",
+          "end": "2010-09-30",
+          "revenue": 8.065,
+          "profit": 2.966,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/1403161/000138410812000011/0001384108-12-000011-index.htm"
+          ]
+        },
+        {
+          "start": "2014-10-01",
+          "end": "2015-09-30",
+          "revenue": 13.88,
+          "profit": 6.328,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/1403161/000140316117000044/0001403161-17-000044-index.htm"
+          ]
+        },
+        {
+          "start": "2019-10-01",
+          "end": "2020-09-30",
+          "revenue": 21.846,
+          "profit": 10.866,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/1403161/000140316120000070/0001403161-20-000070-index.htm",
+            "https://www.sec.gov/Archives/edgar/data/1403161/000140316122000081/0001403161-22-000081-index.htm"
+          ]
+        },
+        {
+          "start": "2021-10-01",
+          "end": "2022-09-30",
+          "revenue": 29.31,
+          "profit": 14.957,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/1403161/000140316124000058/0001403161-24-000058-index.htm"
+          ]
+        },
+        {
+          "start": "2022-10-01",
+          "end": "2023-09-30",
+          "revenue": 32.653,
+          "profit": 17.273,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/1403161/000140316125000089/0001403161-25-000089-index.htm"
+          ]
+        },
+        {
+          "start": "2023-10-01",
+          "end": "2024-09-30",
+          "revenue": 35.926,
+          "profit": 19.743,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000134/0001403161-26-000134-index.htm"
+          ]
+        },
+        {
+          "start": "2024-10-01",
+          "end": "2025-09-30",
+          "revenue": 40.0,
+          "profit": 20.058,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000134/0001403161-26-000134-index.htm"
+          ]
+        },
+        {
+          "start": "2025-10-01",
+          "end": "2026-09-30",
+          "revenue": 45.903,
+          "profit": 23.504,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000134/0001403161-26-000134-index.htm"
+          ]
+        }
+      ],
+      "recent": null
+    },
+    "sources": [
+      {
+        "label": "业务披露与经营材料",
+        "url": "https://investor.visa.com/news/news-details/2026/Visa-Fiscal-Fourth-Quarter-and-Full-Year-2026-Financial-Results/default.aspx"
+      },
+      {
+        "label": "公司沿革与产品资料",
+        "url": "https://corporate.visa.com/en/about-visa.html"
+      }
+    ]
+  },
+  {
+    "id": "jnj",
+    "name": "强生",
+    "en": "Johnson & Johnson",
+    "ticker": "JNJ",
+    "region": "美国",
+    "sector": "医疗健康",
+    "model": "创新药与医疗器械",
+    "private": false,
+    "valuation": {
+      "value": 636.3,
+      "date": "2026-12-03",
+      "kind": "上市市值",
+      "url": "https://analysthero.com/history/2026-12-03"
+    },
+    "question": "药品的专利会到期，外科医生学会使用的器械呢？",
+    "business": "创新药通过医疗和报销体系销售，医疗器械通过医院采购、手术培训和专业渠道进入临床。两条线的更新周期不同。",
+    "moat": "药品优势依赖临床证据、专利与研发管线，器械则依赖临床工作习惯、装机、服务和医生培训。",
+    "market": "创新药面对同适应证药品与生物类似药。器械面对专业器械厂与医院的集中采购。医院可能既是购买者也是使用场所。",
+    "economics": "药品专利到期会造成收入台阶，器械更受手术量影响。剥离收益与诉讼费用会让集团净利润偏离日常经营表现。",
+    "history": [
+      {
+        "period": "1886",
+        "title": "外科用品",
+        "text": "无菌敷料等产品进入医院，制造标准和医护人员的信任构成起点。"
+      },
+      {
+        "period": "20世纪后半叶",
+        "title": "多业务医疗集团",
+        "text": "药品、器械与消费健康共同经营，分销渠道和资本回收周期逐渐分化。"
+      },
+      {
+        "period": "2023",
+        "title": "剥离消费健康",
+        "text": "分拆 Kenvue 后，创新药和医疗科技成为两个经营分部。比较历史净利要留意终止经营与处置收益。"
+      }
+    ],
+    "thesis": "器械有望缓冲部分药品专利到期冲击，取决于新增手术和新品能否贡献足够利润。",
+    "test": "对照重点药品净销售与 MedTech 有机增长，剔开并购和处置影响。若双分部持续同步减速，降低分散风险的估计。",
+    "financials": {
+      "unit": "USD",
+      "measure": "净利润",
+      "revenueLabel": "营收",
+      "annual": [
+        {
+          "start": "2021-01-04",
+          "end": "2022-01-02",
+          "revenue": 78.74,
+          "profit": 20.878,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/200406/000020040624000013/0000200406-24-000013-index.htm"
+          ]
+        },
+        {
+          "start": "2022-01-03",
+          "end": "2023-01-01",
+          "revenue": 79.99,
+          "profit": 17.941,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/200406/000020040625000038/0000200406-25-000038-index.htm"
+          ]
+        },
+        {
+          "start": "2023-01-02",
+          "end": "2023-12-31",
+          "revenue": 85.159,
+          "profit": 35.153,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/200406/000020040626000016/0000200406-26-000016-index.htm"
+          ]
+        },
+        {
+          "start": "2024-01-01",
+          "end": "2024-12-29",
+          "revenue": 88.821,
+          "profit": 14.066,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/200406/000020040626000016/0000200406-26-000016-index.htm"
+          ]
+        },
+        {
+          "start": "2024-12-30",
+          "end": "2025-12-28",
+          "revenue": 94.193,
+          "profit": 26.804,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/200406/000020040626000016/0000200406-26-000016-index.htm"
+          ]
+        }
+      ],
+      "recent": {
+        "start": "2026-06-29",
+        "end": "2026-09-27",
+        "revenue": 25.399,
+        "profit": 0.21,
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/200406/000020040626000197/0000200406-26-000197-index.htm"
+        ]
+      },
+      "note": "历史比较包含终止经营及分拆收益的影响，集团净利不能直接代表持续经营利润。"
+    },
+    "sources": [
+      {
+        "label": "业务披露与经营材料",
+        "url": "https://www.jnj.com/media-center/press-releases/johnson-johnson-reports-q4-and-full-year-2025-results"
+      },
+      {
+        "label": "公司沿革与产品资料",
+        "url": "https://www.jnj.com/our-heritage/our-beginning"
+      }
+    ]
+  },
+  {
+    "id": "asml",
+    "name": "阿斯麦",
+    "en": "ASML",
+    "ticker": "ASML",
+    "region": "荷兰",
+    "sector": "芯片与设备",
+    "model": "光刻设备与装机服务",
+    "private": false,
+    "valuation": {
+      "value": 526.9,
+      "date": "2026-12-03",
+      "kind": "上市市值",
+      "url": "https://analysthero.com/history/2026-12-03"
+    },
+    "question": "卖出一台光刻机，为什么会开启几十年的客户关系？",
+    "business": "晶圆厂为光刻设备、升级和现场维护付费。客户真正关心的是良率、每小时合格晶圆数和设备可用时间。",
+    "moat": "光源、蔡司光学系统、精密运动控制和客户工艺长期协同。复制某个组件无法替代整套已验证的生产流程。",
+    "market": "先进逻辑及存储晶圆厂是主要买方，EUV 和成熟 DUV 的竞争格局不同。购买量也受晶圆厂资本开支与出口政策影响。",
+    "economics": "新机订单确认有波动，装机服务逐步累积。新一代设备前期成本、收入确认时点和客户延期都能改变季度毛利。",
+    "history": [
+      {
+        "period": "1984",
+        "title": "光刻设备初创",
+        "text": "为晶圆厂提供把电路图案转移到晶圆上的设备，精度与吞吐量一起决定价值。"
+      },
+      {
+        "period": "2010年代",
+        "title": "EUV 从试验走向量产",
+        "text": "与供应商和客户共同解决光源、掩模等问题。量产验证把多年研发转化为进入壁垒。"
+      },
+      {
+        "period": "2020年代",
+        "title": "装机服务与高数值孔径",
+        "text": "设备升级、维护与 High-NA EUV 同时推进。客户可以延长旧设备寿命，也可以引入新工艺。"
+      }
+    ],
+    "thesis": "现有 EUV 装机的服务收入比新机订单更平稳，High-NA 的价值取决于客户实际量产采用速度。",
+    "test": "分看 EUV 系统销售、装机服务收入与主要客户资本开支。若吞吐量与良率进步不足以降低每片成本，高价新机的采用会延后。",
+    "financials": {
+      "unit": "EUR",
+      "measure": "净利润",
+      "revenueLabel": "营收",
+      "annual": [
+        {
+          "start": "2010-01-01",
+          "end": "2010-12-31",
+          "revenue": 4.50794,
+          "profit": 1.02182,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/937966/000119312513053249/0001193125-13-053249-index.htm"
+          ]
+        },
+        {
+          "start": "2015-01-01",
+          "end": "2015-12-31",
+          "revenue": 6.2874,
+          "profit": 1.3872,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/937966/000093796618000007/0000937966-18-000007-index.htm"
+          ]
+        },
+        {
+          "start": "2020-01-01",
+          "end": "2020-12-31",
+          "revenue": 13.9785,
+          "profit": 3.5537,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/937966/000093796623000014/0000937966-23-000014-index.htm"
+          ]
+        },
+        {
+          "start": "2022-01-01",
+          "end": "2022-12-31",
+          "revenue": 21.1734,
+          "profit": 5.6242,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/937966/000093796625000009/0000937966-25-000009-index.htm"
+          ]
+        },
+        {
+          "start": "2023-01-01",
+          "end": "2023-12-31",
+          "revenue": 27.5585,
+          "profit": 7.839,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/937966/000162828026011378/0001628280-26-011378-index.htm"
+          ]
+        },
+        {
+          "start": "2024-01-01",
+          "end": "2024-12-31",
+          "revenue": 28.2629,
+          "profit": 7.5716,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/937966/000162828026011378/0001628280-26-011378-index.htm"
+          ]
+        },
+        {
+          "start": "2025-01-01",
+          "end": "2025-12-31",
+          "revenue": 32.6673,
+          "profit": 9.6094,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/937966/000162828026011378/0001628280-26-011378-index.htm"
+          ]
+        }
+      ],
+      "recent": {
+        "start": "2026-06-29",
+        "end": "2026-09-27",
+        "revenue": 11.7,
+        "profit": 5,
+        "sources": [
+          "https://www.investor.asml.com/news-releases/news-release-details/asml-reports-eu11.7-billion-total-net-sales-and-eu5.0-billion-net-income-q3-2026"
+        ]
+      }
+    },
+    "sources": [
+      {
+        "label": "业务披露与经营材料",
+        "url": "https://ourbrand.asml.com/asset/d5e933d7-78d0-406c-aed7-a46626e63381/2026_-AGM-_presentation.pdf#page=23"
+      },
+      {
+        "label": "公司沿革与产品资料",
+        "url": "https://www.asml.com/en/company/about-asml"
+      }
+    ],
+    "evidence": {
+      "title": "卖机器之后的经常收入",
+      "text": "2024 至 2025 年，服务和现场升级收入由 64.94 亿欧元增至 81.93 亿欧元。把这部分与新机销售拆开，可以观察存量设备是否在持续产生收入。",
+      "url": "https://ourbrand.asml.com/m/71076aaad607de4d/original/Exhibit%2015.2.pdf#page=54"
+    }
+  },
+  {
+    "id": "icbc",
+    "name": "中国工商银行",
+    "en": "ICBC",
+    "ticker": "601398 / 1398",
+    "region": "中国内地",
+    "sector": "金融",
+    "model": "大型存贷银行",
+    "private": false,
+    "valuation": {
+      "value": 485.9,
+      "date": "2026-12-03",
+      "kind": "上市市值",
+      "url": "https://analysthero.com/history/2026-12-03"
+    },
+    "question": "存款越来越多，为什么股东回报率仍有可能下降？",
+    "business": "吸收企业与居民存款，向工商企业、住房按揭及其他客户投放贷款，另收取结算、理财等服务费用。",
+    "moat": "网点、工资代发、对公结算与大型企业往来形成低成本存款基础。优势需要在扣除风险与资本成本后验证。",
+    "market": "中国大型商业银行面对同业、债券融资和各类储蓄替代品。贷款利率、存款重定价和信贷政策共同塑造收益。",
+    "economics": "2023 至 2025 年净息差由 1.41% 降至 1.15%，加权平均净资产收益率由 10.66% 降至 9.45%。资产扩大可以与单位资本回报下降同时发生。",
+    "history": [
+      {
+        "period": "1984",
+        "title": "承接工商信贷",
+        "text": "承接面向城市工商企业的银行业务，企业账户与结算关系奠定客户基础。"
+      },
+      {
+        "period": "2005–2006",
+        "title": "改制与上市",
+        "text": "股份制改造并在上海、香港上市。拨备、资本充足与股东回报进入统一披露框架。"
+      },
+      {
+        "period": "2020年代",
+        "title": "低息差环境",
+        "text": "贷款定价下行使存款成本、非息收入与信用损失更重要。规模增长越来越难单独解释利润。"
+      }
+    ],
+    "thesis": "存款重定价可能缓和息差压力，能否恢复股东回报仍取决于资产收益与信用成本。",
+    "test": "逐期比较净息差、净资产收益率及关注类贷款。若息差企稳但资产质量恶化，不能据此判断盈利已见底。",
+    "financials": {
+      "unit": "CNY",
+      "measure": "净利润",
+      "revenueLabel": "营收",
+      "annual": [
+        {
+          "start": "2023-01-01",
+          "end": "2023-12-31",
+          "revenue": 843.07,
+          "profit": 365.116,
+          "sources": [
+            "https://www.chinamoney.org.cn/dqs/cm-s-notice-query/fileDownLoad.do?contentId=3356898&mode=save&priority=0#page=19"
+          ]
+        },
+        {
+          "start": "2024-01-01",
+          "end": "2024-12-31",
+          "revenue": 821.803,
+          "profit": 366.946,
+          "sources": [
+            "https://www.chinamoney.org.cn/dqs/cm-s-notice-query/fileDownLoad.do?contentId=3356898&mode=save&priority=0#page=19"
+          ]
+        },
+        {
+          "start": "2025-01-01",
+          "end": "2025-12-31",
+          "revenue": 838.27,
+          "profit": 370.766,
+          "sources": [
+            "https://www.chinamoney.org.cn/dqs/cm-s-notice-query/fileDownLoad.do?contentId=3356898&mode=save&priority=0#page=19"
+          ]
+        }
+      ],
+      "recent": {
+        "start": "2026-01-01",
+        "end": "2026-09-30",
+        "revenue": 695.947,
+        "profit": 288.278,
+        "sources": [
+          "https://paper.cnstock.com/html/2026-10/31/content_2285234.htm"
+        ]
+      },
+      "note": "集团口径；银行经营还应看息差、资产质量与资本回报。净利润占营收比例不宜与制造企业直接比较。"
+    },
+    "sources": [
+      {
+        "label": "业务披露与经营材料",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-03-28/1225047240.PDF#page=26"
+      },
+      {
+        "label": "公司沿革与产品资料",
+        "url": "https://www.icbc.com.cn/ICBCLtd/%E6%8A%95%E8%B5%84%E8%80%85%E5%85%B3%E7%B3%BB/%E6%8A%95%E8%B5%84%E8%80%85%E6%9C%8D%E5%8A%A1/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98/"
+      },
+      {
+        "label": "2023–2025 净息差与净资产收益率",
+        "url": "https://www.chinamoney.org.cn/dqs/cm-s-notice-query/fileDownLoad.do?contentId=3356898&mode=save&priority=0#page=19"
+      }
+    ],
+    "evidence": {
+      "title": "资产规模与资本回报可以背离",
+      "text": "2023 至 2025 年，集团净利润由 3,651.16 亿元增至 3,707.66 亿元，加权平均净资产收益率却从 10.66% 降至 9.45%。看利润总量与看每单位资本的回报，会读出两种变化。",
+      "url": "https://www.chinamoney.org.cn/dqs/cm-s-notice-query/fileDownLoad.do?contentId=3356898&mode=save&priority=0#page=19"
+    }
+  },
+  {
+    "id": "costco",
+    "name": "开市客",
+    "en": "Costco Wholesale",
+    "ticker": "COST",
+    "region": "美国",
+    "sector": "消费与零售",
+    "model": "会员制仓储零售",
+    "private": false,
+    "valuation": {
+      "value": 485.4,
+      "date": "2026-12-03",
+      "kind": "上市市值",
+      "url": "https://analysthero.com/history/2026-12-03"
+    },
+    "question": "一家零售商主动少赚商品差价，它从哪里取回这笔钱？",
+    "business": "会员预付年费取得购买资格，Costco 以精简品类、大包装和高周转维持低价，同时保留商品毛利。",
+    "moat": "商品便宜提升续卡意愿，稳定的会员和单品销量增强采购议价权，再支持低价。链条任一环节失效都会影响另外两环。",
+    "market": "面向有储存空间、愿意集中采购的家庭与小企业，和山姆会员店、折扣店及线上零售竞争。",
+    "economics": "会员费是重要收入，但年费需要递延确认，商品毛利也要覆盖门店人工和租金。不能直接把会员费当作净利润。",
+    "history": [
+      {
+        "period": "1983",
+        "title": "仓储俱乐部",
+        "text": "以会员资格和有限 SKU 换取集中采购需求及快速库存周转。"
+      },
+      {
+        "period": "1993–1995",
+        "title": "并购与自有品牌",
+        "text": "与 Price Club 合并，推出 Kirkland Signature，采购规模能够支持自有品牌质量控制。"
+      },
+      {
+        "period": "2020年代",
+        "title": "成熟门店与新市场",
+        "text": "会员费调整和高阶会员改变单会员收入。新市场的消费习惯与续卡表现需要独立验证。"
+      }
+    ],
+    "thesis": "会员费提价可以增强利润，只要低价承诺仍能用实际商品篮子兑现。",
+    "test": "对照续卡率、付费家庭、同店客流和商品毛利。若提价后客流与续卡连续走弱，会员收入增长可能只是一轮提前兑现。",
+    "financials": {
+      "unit": "USD",
+      "measure": "净利润",
+      "revenueLabel": "营收",
+      "annual": [
+        {
+          "start": "2009-08-31",
+          "end": "2010-08-29",
+          "revenue": 77.946,
+          "profit": 1.303,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/909832/000119312512428890/0001193125-12-428890-index.htm"
+          ]
+        },
+        {
+          "start": "2014-09-01",
+          "end": "2015-08-30",
+          "revenue": 116.199,
+          "profit": 2.377,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/909832/000090983217000014/0000909832-17-000014-index.htm"
+          ]
+        },
+        {
+          "start": "2019-09-02",
+          "end": "2020-08-30",
+          "revenue": 166.761,
+          "profit": 4.002,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/909832/000090983222000021/0000909832-22-000021-index.htm"
+          ]
+        },
+        {
+          "start": "2021-08-30",
+          "end": "2022-08-28",
+          "revenue": 226.954,
+          "profit": 5.844,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/909832/000090983224000049/0000909832-24-000049-index.htm"
+          ]
+        },
+        {
+          "start": "2022-08-29",
+          "end": "2023-09-03",
+          "revenue": 242.29,
+          "profit": 6.292,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/909832/000090983225000101/0000909832-25-000101-index.htm"
+          ]
+        },
+        {
+          "start": "2023-09-04",
+          "end": "2024-09-01",
+          "revenue": 254.453,
+          "profit": 7.367,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/909832/000090983225000101/0000909832-25-000101-index.htm",
+            "https://www.sec.gov/Archives/edgar/data/909832/000090983226000093/0000909832-26-000093-index.htm"
+          ]
+        },
+        {
+          "start": "2024-09-02",
+          "end": "2025-08-31",
+          "revenue": 275.235,
+          "profit": 8.099,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/909832/000090983225000101/0000909832-25-000101-index.htm",
+            "https://www.sec.gov/Archives/edgar/data/909832/000090983226000093/0000909832-26-000093-index.htm"
+          ]
+        },
+        {
+          "start": "2025-09-01",
+          "end": "2026-08-30",
+          "revenue": 303.154,
+          "profit": 9.226,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/909832/000090983226000093/0000909832-26-000093-index.htm"
+          ]
+        }
+      ],
+      "recent": null
+    },
+    "sources": [
+      {
+        "label": "业务披露与经营材料",
+        "url": "https://investor.costco.com/news/news-details/2026/Costco-Wholesale-Corporation-Reports-Fourth-Quarter-and-Fiscal-Year-2026-Operating-Results/"
+      },
+      {
+        "label": "公司沿革与产品资料",
+        "url": "https://www.costco.com/f/-/company-information"
+      }
+    ],
+    "evidence": {
+      "title": "提价之后，会员还会留下吗？",
+      "text": "2026 财年全球续卡率为 89.8%，美国和加拿大为 92.3%。当年会员费收入增长 11%，其中约三成增量来自费率上调，其余还受新增会员与升级等影响。",
+      "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000093/0000909832-26-000093-index.htm"
+    }
+  },
+  {
+    "id": "palantir",
+    "name": "帕兰提尔",
+    "en": "Palantir Technologies",
+    "ticker": "PLTR",
+    "region": "美国",
+    "sector": "平台与软件",
+    "model": "组织数据与决策软件",
+    "private": false,
+    "valuation": {
+      "value": 437.8,
+      "date": "2026-12-03",
+      "kind": "上市市值",
+      "url": "https://analysthero.com/history/2026-12-03"
+    },
+    "question": "让模型接触真实业务时，最难替换的是模型还是权限和流程？",
+    "business": "向政府和企业提供数据整合与业务操作软件，按合同、订阅及服务收费。部署往往需要结合客户实际流程。",
+    "moat": "数据对象、权限和操作规则接入日常工作后，迁移需要业务部门重做验证。深度定制同时可能限制交付团队的扩张速度。",
+    "market": "政府项目依赖采购周期，商业客户可选择云平台、数据仓库、系统集成商或自建。试点数量与规模化合同要分别观察。",
+    "economics": "软件复用提高毛利，现场交付消耗人力。股权激励、合同回款节奏和大客户集中影响每股价值与现金转换。",
+    "history": [
+      {
+        "period": "2000年代",
+        "title": "服务情报分析",
+        "text": "Gotham 整合分散数据，政府客户要求细粒度权限与审计，建立高门槛也拉长销售周期。"
+      },
+      {
+        "period": "2010年代",
+        "title": "进入企业运营",
+        "text": "Foundry 把数据整合扩展到供应链和工厂，商业客户更容易用运营改善来衡量投入。"
+      },
+      {
+        "period": "2023起",
+        "title": "模型连接业务动作",
+        "text": "AIP 把模型接入已有数据与权限层。试点能否扩成跨部门合同决定产品化程度。"
+      }
+    ],
+    "thesis": "如果部署经验能复用，商业收入增速应能持续超过新增交付人力成本。",
+    "test": "核对商业客户数、单客收入和 GAAP 营业利润率。若客户数上升而单客收入与利润率同时连续下滑，重新检查试点转化。",
+    "financials": {
+      "unit": "USD",
+      "measure": "净利润",
+      "revenueLabel": "营收",
+      "annual": [
+        {
+          "start": "2020-01-01",
+          "end": "2020-12-31",
+          "revenue": 1.09267,
+          "profit": -1.16639,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/1321655/000132165523000011/0001321655-23-000011-index.htm"
+          ]
+        },
+        {
+          "start": "2022-01-01",
+          "end": "2022-12-31",
+          "revenue": 1.90587,
+          "profit": -0.37371,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/1321655/000132165525000022/0001321655-25-000022-index.htm",
+            "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000019/0001321655-26-000019-index.htm"
+          ]
+        },
+        {
+          "start": "2023-01-01",
+          "end": "2023-12-31",
+          "revenue": 2.22501,
+          "profit": 0.20983,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000011/0001321655-26-000011-index.htm",
+            "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000019/0001321655-26-000019-index.htm"
+          ]
+        },
+        {
+          "start": "2024-01-01",
+          "end": "2024-12-31",
+          "revenue": 2.86551,
+          "profit": 0.46219,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000011/0001321655-26-000011-index.htm",
+            "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000019/0001321655-26-000019-index.htm"
+          ]
+        },
+        {
+          "start": "2025-01-01",
+          "end": "2025-12-31",
+          "revenue": 4.47545,
+          "profit": 1.62503,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000011/0001321655-26-000011-index.htm",
+            "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000019/0001321655-26-000019-index.htm"
+          ]
+        }
+      ],
+      "recent": {
+        "start": "2026-07-01",
+        "end": "2026-09-30",
+        "revenue": 2.31341,
+        "profit": 1.12801,
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000048/0001321655-26-000048-index.htm"
+        ]
+      }
+    },
+    "sources": [
+      {
+        "label": "业务披露与经营材料",
+        "url": "https://investors.palantir.com/files/2025%20FY%20PLTR%2010-K.pdf#page=5"
+      },
+      {
+        "label": "公司沿革与产品资料",
+        "url": "https://www.sec.gov/Archives/edgar/data/1321655/000132165524000022/pltr-20231231.htm"
+      }
+    ]
+  },
+  {
+    "id": "cisco",
+    "name": "思科",
+    "en": "Cisco Systems",
+    "ticker": "CSCO",
+    "region": "美国",
+    "sector": "芯片与设备",
+    "model": "网络设备与运维软件",
+    "private": false,
+    "valuation": {
+      "value": 430.0,
+      "date": "2026-12-03",
+      "kind": "上市市值",
+      "url": "https://analysthero.com/history/2026-12-03"
+    },
+    "question": "网络越复杂，设备商能否把一次换机变成持续的运维收入？",
+    "business": "企业、电信商和云客户采购交换机、路由器等设备，同时为技术支持、安全和可观测软件付费。",
+    "moat": "现有网络的兼容、工程师认证和维护经验带来迁移成本。超大云厂商更有能力采用白牌硬件及自研运维。",
+    "market": "企业园区网面对多家设备商，数据中心面对 Arista 等对手，安全与日志分析又面对独立软件厂商。",
+    "economics": "硬件订单受换机周期影响，经常性软件收入提高可见度。收购并表会机械抬高订阅占比，必须观察有机增长。",
+    "history": [
+      {
+        "period": "1980年代",
+        "title": "连接异构网络",
+        "text": "路由器解决不同网络之间的连接问题，收入跟随企业组网投入。"
+      },
+      {
+        "period": "1990–2000年代",
+        "title": "从路由扩展到交换",
+        "text": "更多企业网络采用统一设备和管理工具，维护合同随装机量增长。"
+      },
+      {
+        "period": "2024起",
+        "title": "纳入 Splunk",
+        "text": "收购 Splunk 后，日志分析、安全与网络设备共同销售。买硬件与续订软件的决策人可能不同。"
+      }
+    ],
+    "thesis": "企业设备基础有利于交叉销售，云客户仍可能把网络软件和硬件拆开采购。",
+    "test": "比较有机经常性收入、合同续约与网络产品订单。若并购影响消退后软件停滞，交叉销售预期需要下调。",
+    "financials": {
+      "unit": "USD",
+      "measure": "净利润",
+      "revenueLabel": "营收",
+      "annual": [
+        {
+          "start": "2009-07-26",
+          "end": "2010-07-31",
+          "revenue": 40.04,
+          "profit": 7.767,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/858877/000119312512388590/0001193125-12-388590-index.htm"
+          ]
+        },
+        {
+          "start": "2014-07-27",
+          "end": "2015-07-25",
+          "revenue": 49.161,
+          "profit": 8.981,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/858877/000085887716000117/0000858877-16-000117-index.htm",
+            "https://www.sec.gov/Archives/edgar/data/858877/000085887717000016/0000858877-17-000016-index.htm"
+          ]
+        },
+        {
+          "start": "2019-07-28",
+          "end": "2020-07-25",
+          "revenue": 49.301,
+          "profit": 11.214,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/858877/000085887722000013/0000858877-22-000013-index.htm"
+          ]
+        },
+        {
+          "start": "2021-08-01",
+          "end": "2022-07-30",
+          "revenue": 51.557,
+          "profit": 11.812,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/858877/000085887724000017/0000858877-24-000017-index.htm",
+            "https://www.sec.gov/Archives/edgar/data/858877/000130817926000439/0001308179-26-000439-index.htm"
+          ]
+        },
+        {
+          "start": "2022-07-31",
+          "end": "2023-07-29",
+          "revenue": 56.998,
+          "profit": 12.613,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/858877/000085887725000111/0000858877-25-000111-index.htm",
+            "https://www.sec.gov/Archives/edgar/data/858877/000130817926000439/0001308179-26-000439-index.htm"
+          ]
+        },
+        {
+          "start": "2023-07-30",
+          "end": "2024-07-27",
+          "revenue": 53.803,
+          "profit": 10.32,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/858877/000085887726000132/0000858877-26-000132-index.htm",
+            "https://www.sec.gov/Archives/edgar/data/858877/000130817926000439/0001308179-26-000439-index.htm"
+          ]
+        },
+        {
+          "start": "2024-07-28",
+          "end": "2025-07-26",
+          "revenue": 56.654,
+          "profit": 10.18,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/858877/000085887726000132/0000858877-26-000132-index.htm",
+            "https://www.sec.gov/Archives/edgar/data/858877/000130817926000439/0001308179-26-000439-index.htm"
+          ]
+        },
+        {
+          "start": "2025-07-27",
+          "end": "2026-07-25",
+          "revenue": 63.325,
+          "profit": 13.267,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/858877/000085887726000132/0000858877-26-000132-index.htm",
+            "https://www.sec.gov/Archives/edgar/data/858877/000130817926000439/0001308179-26-000439-index.htm"
+          ]
+        }
+      ],
+      "recent": {
+        "start": "2026-07-26",
+        "end": "2026-10-24",
+        "revenue": 18.517,
+        "profit": 4.552,
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/858877/000085887726000185/0000858877-26-000185-index.htm"
+        ]
+      }
+    },
+    "sources": [
+      {
+        "label": "业务披露与经营材料",
+        "url": "https://investor.cisco.com/news/news-details/2026/CISCO-REPORTS-FOURTH-QUARTER-AND-FISCAL-YEAR-2026-EARNINGS/default.aspx"
+      },
+      {
+        "label": "公司沿革与产品资料",
+        "url": "https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2024/m03/cisco-completes-acquisition-of-splunk.html"
+      }
+    ]
+  },
+  {
+    "id": "coke",
+    "name": "可口可乐",
+    "en": "The Coca-Cola Company",
+    "ticker": "KO",
+    "region": "美国",
+    "sector": "消费与零售",
+    "model": "浓缩液与装瓶授权",
+    "private": false,
+    "valuation": {
+      "value": 407.9,
+      "date": "2026-12-03",
+      "kind": "上市市值",
+      "url": "https://analysthero.com/history/2026-12-03"
+    },
+    "question": "把含水最多的运输环节交给别人，品牌方还掌握什么？",
+    "business": "向装瓶伙伴销售浓缩液与糖浆，部分市场也销售成品。装瓶商负责加水、包装、运输和终端陈列。",
+    "moat": "品牌需求与随处可得的冷饮终端相互加强。合同和伙伴利润决定了这张分销网络是否愿意持续投资。",
+    "market": "全球即饮饮料与百事、当地品牌、瓶装水和无糖饮料竞争。消费场合和餐饮渠道改变规格、售价与组合。",
+    "economics": "浓缩液轻资产，成品装瓶收入高而单位利润率低。把装瓶业务再授权可能同时压低报表营收、抬高利润率。",
+    "history": [
+      {
+        "period": "1886–1899",
+        "title": "配方与装瓶权",
+        "text": "从汽水柜台糖浆发展到授权装瓶，使品牌可以借助地方资本扩大覆盖。"
+      },
+      {
+        "period": "20世纪",
+        "title": "本地分销网络",
+        "text": "装瓶商承担配送和终端关系，母公司集中品牌营销，规模扩张不要求总部拥有每条产线。"
+      },
+      {
+        "period": "2010年代以后",
+        "title": "重整装瓶边界",
+        "text": "美国等市场再特许经营，改变合并报表结构。读长期数据要把实际销量、价格组合和并表范围拆开。"
+      }
+    ],
+    "thesis": "提价与更好的包装组合可支持盈利，持续溢价取决于销量与渠道健康。",
+    "test": "并看单位箱销量、价格组合和装瓶伙伴利润。若有机收入仅靠提价而销量连续下滑，需要下调长期品牌定价权。",
+    "financials": {
+      "unit": "USD",
+      "measure": "净利润",
+      "revenueLabel": "营收",
+      "annual": [
+        {
+          "start": "2020-01-01",
+          "end": "2020-12-31",
+          "revenue": 33.014,
+          "profit": 7.747,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/21344/000002134423000011/0000021344-23-000011-index.htm"
+          ]
+        },
+        {
+          "start": "2022-01-01",
+          "end": "2022-12-31",
+          "revenue": 43.004,
+          "profit": 9.542,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/21344/000002134425000047/0000021344-25-000047-index.htm"
+          ]
+        },
+        {
+          "start": "2023-01-01",
+          "end": "2023-12-31",
+          "revenue": 45.754,
+          "profit": 10.714,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/21344/000162828026010047/0001628280-26-010047-index.htm"
+          ]
+        },
+        {
+          "start": "2024-01-01",
+          "end": "2024-12-31",
+          "revenue": 47.061,
+          "profit": 10.631,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/21344/000162828026010047/0001628280-26-010047-index.htm"
+          ]
+        },
+        {
+          "start": "2025-01-01",
+          "end": "2025-12-31",
+          "revenue": 47.941,
+          "profit": 13.107,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/21344/000162828026010047/0001628280-26-010047-index.htm"
+          ]
+        }
+      ],
+      "recent": {
+        "start": "2026-07-04",
+        "end": "2026-10-02",
+        "revenue": 13.38,
+        "profit": 4.009,
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/21344/000162828026067844/0001628280-26-067844-index.htm"
+        ]
+      }
+    },
+    "sources": [
+      {
+        "label": "业务披露与经营材料",
+        "url": "https://investors.coca-colacompany.com/filings-reports/annual-filings-10-k/content/0000021344-25-000011/0000021344-25-000011.pdf#page=6"
+      },
+      {
+        "label": "公司沿革与产品资料",
+        "url": "https://investors.coca-colacompany.com/_assets/_263436e4b6d0c6f898f407e070e8452a/cocacolacompany/news/2017-10-30_The_Coca_Cola_Company_Completes_Refranchising_of_914.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "id": "pg",
+    "name": "宝洁",
+    "en": "Procter & Gamble",
+    "ticker": "PG",
+    "region": "美国",
+    "sector": "消费与零售",
+    "model": "品牌日用品",
+    "private": false,
+    "valuation": {
+      "value": 406.0,
+      "date": "2026-12-03",
+      "kind": "上市市值",
+      "url": "https://analysthero.com/history/2026-12-03"
+    },
+    "question": "一瓶洗衣液涨价之后，客户会换小包装，还是改买商超自有品牌？",
+    "business": "通过零售商、电商等渠道销售清洁、护理和卫生用品，靠高频复购、品牌组合及产品升级获取收入。",
+    "moat": "配方、消费者习惯和货架覆盖共同降低重复获客成本。大型零售商掌握陈列与数据，也能推广自有品牌。",
+    "market": "同一货架上既有其他全国品牌，也有零售商自有品牌。高低价格带之间的迁移会早于总销量变化。",
+    "economics": "提价能覆盖原料和运输涨价，但会引起降档、促销或份额流失。有机销售需要分解为价格、销量与组合。",
+    "history": [
+      {
+        "period": "1837",
+        "title": "肥皂与蜡烛",
+        "text": "从家庭必需品起步，分销能力和稳定质量支持重复购买。"
+      },
+      {
+        "period": "20世纪",
+        "title": "独立品牌与品类研发",
+        "text": "品牌管理、广告以及 Tide 等产品创新把同一销售网络拓展到多个细分品类。"
+      },
+      {
+        "period": "2010年代以后",
+        "title": "收缩品牌组合",
+        "text": "出售一批非核心品牌，资源更集中于优势品类。增长更多取决于每个品类里的溢价和份额。"
+      }
+    ],
+    "thesis": "品牌力若能抵御自有品牌竞争，提价放缓后仍能靠销量或产品组合保住有机增长。",
+    "test": "对照有机销量、定价贡献和品类份额。若价格仍涨而销量与份额长期双降，降低对品牌护城河的判断。",
+    "financials": {
+      "unit": "USD",
+      "measure": "净利润",
+      "revenueLabel": "营收",
+      "annual": [
+        {
+          "start": "2009-07-01",
+          "end": "2010-06-30",
+          "revenue": 77.567,
+          "profit": 12.736,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/80424/000008042412000063/0000080424-12-000063-index.htm"
+          ]
+        },
+        {
+          "start": "2014-07-01",
+          "end": "2015-06-30",
+          "revenue": 70.749,
+          "profit": 7.036,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/80424/000008042417000047/0000080424-17-000047-index.htm"
+          ]
+        },
+        {
+          "start": "2019-07-01",
+          "end": "2020-06-30",
+          "revenue": 70.95,
+          "profit": 13.027,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/80424/000008042422000064/0000080424-22-000064-index.htm"
+          ]
+        },
+        {
+          "start": "2021-07-01",
+          "end": "2022-06-30",
+          "revenue": 80.187,
+          "profit": 14.742,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/80424/000008042424000083/0000080424-24-000083-index.htm"
+          ]
+        },
+        {
+          "start": "2022-07-01",
+          "end": "2023-06-30",
+          "revenue": 82.006,
+          "profit": 14.653,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/80424/000008042425000076/0000080424-25-000076-index.htm"
+          ]
+        },
+        {
+          "start": "2023-07-01",
+          "end": "2024-06-30",
+          "revenue": 84.039,
+          "profit": 14.879,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/80424/000008042426000103/0000080424-26-000103-index.htm"
+          ]
+        },
+        {
+          "start": "2024-07-01",
+          "end": "2025-06-30",
+          "revenue": 84.284,
+          "profit": 15.974,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/80424/000008042426000103/0000080424-26-000103-index.htm"
+          ]
+        },
+        {
+          "start": "2025-07-01",
+          "end": "2026-06-30",
+          "revenue": 87.032,
+          "profit": 16.046,
+          "sources": [
+            "https://www.sec.gov/Archives/edgar/data/80424/000008042426000103/0000080424-26-000103-index.htm"
+          ]
+        }
+      ],
+      "recent": {
+        "start": "2026-07-01",
+        "end": "2026-09-30",
+        "revenue": 23.276,
+        "profit": 4.731,
+        "sources": [
+          "https://www.sec.gov/Archives/edgar/data/80424/000008042426000256/0000080424-26-000256-index.htm"
+        ]
+      }
+    },
+    "sources": [
+      {
+        "label": "业务披露与经营材料",
+        "url": "https://www.pginvestor.com/about-pg/PG-at-a-Glance/"
+      },
+      {
+        "label": "公司沿革与产品资料",
+        "url": "https://us.pg.com/innovation/"
+      }
+    ]
+  },
+  {
+    "id": "bytedance",
+    "name": "字节跳动",
+    "en": "ByteDance",
+    "ticker": "未上市",
+    "region": "中国内地",
+    "sector": "平台与软件",
+    "model": "内容推荐与兴趣电商",
+    "private": true,
+    "valuation": {
+      "value": 400.0,
+      "date": "2026-11-12",
+      "kind": "投资者回购方案 · 媒体报道",
+      "url": "https://www.theinformation.com/articles/bytedance-buy-back-shares-400-billion-valuation",
+      "alternative": {
+        "value": 550,
+        "date": "2026-02-25",
+        "kind": "老股拟转让 · 媒体报道",
+        "url": "https://www.reuters.com/world/china/bytedance-valued-550-billion-proposed-share-sale-by-general-atlantic-sources-say-2026-02-25/"
+      }
+    },
+    "question": "让用户在没有搜索意图时遇见商品，能创造多大的生意？",
+    "business": "广告主为流量和转化付费，商家参与内容电商，直播等服务也产生收入。推荐系统同时分配观看时长和商业曝光。",
+    "moat": "用户反馈、内容供给和商家投放形成循环。创作者可跨平台，过多商业内容或治理变化也能挤出用户时长。",
+    "market": "抖音与国内视频、电商平台竞争，TikTok 与 Reels、YouTube 竞争。各市场的监管、交易和履约体系不同。",
+    "economics": "广告有规模效应，电商需要支付、治理、履约协同，模型投入又推高成本。私企财务依赖报道，精度低于上市公司。",
+    "history": [
+      {
+        "period": "2012",
+        "title": "推荐新闻",
+        "text": "今日头条以兴趣分发内容，将广告投放与阅读反馈连接。"
+      },
+      {
+        "period": "2016–2018",
+        "title": "短视频出海",
+        "text": "抖音、TikTok 与 musical.ly 的整合把推荐扩展到短视频，更多创作者参与供给。"
+      },
+      {
+        "period": "2020年代",
+        "title": "从观看到购买",
+        "text": "直播和短视频嵌入商品交易，平台可以用成交检验推荐。国际市场和 AI 投入增加新成本。"
+      }
+    ],
+    "thesis": "兴趣电商有机会提高单位时长收入，前提是商家复购和用户留存能抵消补贴与商业化对体验的消耗。",
+    "test": "追踪可交叉核对的营收、净利、商家投入与流量结构。若广告电商继续增长而利润率长期走弱，重新区分新业务投入与主业效率下降。",
+    "financials": {
+      "unit": "USD",
+      "measure": "净利润",
+      "revenueLabel": "营收",
+      "annual": [
+        {
+          "start": "2025-01-01",
+          "end": "2025-12-31",
+          "revenue": 200,
+          "profit": 42,
+          "sources": [
+            "https://www.wsj.com/tech/tiktok-parents-revenue-grows-as-ai-spending-pressures-profits-d16c482e"
+          ]
+        }
+      ],
+      "recent": {
+        "start": "2026-01-01",
+        "end": "2026-06-30",
+        "revenue": 120,
+        "profit": 20,
+        "sources": [
+          "https://www.wsj.com/tech/tiktok-parents-revenue-grows-as-ai-spending-pressures-profits-d16c482e"
+        ]
+      },
+      "note": "《华尔街日报》引述知情人士的近似数，未经本项目从公开审计报表复核。"
+    },
+    "sources": [
+      {
+        "label": "经营数据报道 · WSJ",
+        "url": "https://www.wsj.com/tech/tiktok-parents-revenue-grows-as-ai-spending-pressures-profits-d16c482e"
+      },
+      {
+        "label": "公司沿革与产品资料",
+        "url": "https://www.bytedance.com/about/"
+      },
+      {
+        "label": "老股拟转让报道 · Reuters",
+        "url": "https://www.reuters.com/world/china/bytedance-valued-550-billion-proposed-share-sale-by-general-atlantic-sources-say-2026-02-25/"
+      }
+    ],
+    "evidence": {
+      "title": "收入与利润的不同步",
+      "text": "据报道，2025 年营收约 2,000 亿美元、净利约 420 亿；2026 上半年分别约 1,200 亿和 200 亿。全年和半年不能直接比较增速，但可以检查两段期间利润占收入的比例。",
+      "url": "https://www.wsj.com/tech/tiktok-parents-revenue-grows-as-ai-spending-pressures-profits-d16c482e"
+    }
+  }
+]
